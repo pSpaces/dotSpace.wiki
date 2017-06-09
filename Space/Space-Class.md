@@ -40,7 +40,7 @@ System.Object
 
 ## Remarks
 The Space class is a threadsafe data structure. It implements the [ISpace](ISpace-Interface) interface. 
-<br/><br/>You can add tuples to a Space by using the **Put** methods. Conversely, tuples can be fetched through **Query**,**QueryP**, **QueryAll**, **Get**, **GetP** and **GetAll**. The tuples are inserted using FIFO ordering with respect to pattern matching. 
+<br/><br/>You can add tuples to a Space by using the **Put** methods. Conversely, tuples can be fetched through **Query**,**QueryP**, **QueryAll**, **Get**, **GetP** and **GetAll**. Fetching tuples are done using FIFO ordering with respect to pattern matching. 
 <br/><br/>Please note that all variants of the **Get** operations not only fetches the tuple(s), but also removes them from the space.
 
 ### Performance Considerations
@@ -82,4 +82,4 @@ The Space class utilizes a Readers-Writer-locking mechanism. This means that the
 <br/>
 
 ## See Also
-[ISpace](ISpace-Interface)
+[ISpace](ISpace-Interface), [IPattern](IPattern-Interface), [ITuple](ITuple-Interface), [Tuple](Tuple-Class)
