@@ -9,8 +9,7 @@ public class Space : ISpace
 ## Constructors
 | Name | Description |
 |------|-------------|
-|      |             |
-|      |             |
+|Space()| Initializes a new instance of the Space class that is empty.|
 |      |             |
 
 ## Methods
