@@ -11,7 +11,7 @@ Represents a strongly typed set of tuples that can be access through pattern mat
 |:------|:-------------|
 | Size   | Gets the cardinality of the ITuple. |
 | Item[Int32]   | Gets or sets the field at the specified index. |
-| [Fields](IFields-Interface).Fields   | Gets or sets the field at the specified index. |
+| [IFields](IFields-Interface).Fields   | Gets or sets the array of fields contained within the tuple. |
 
 <br/>
 
