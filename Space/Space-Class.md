@@ -24,7 +24,8 @@ System.Object
 | GetAll(object[])   | Retrieves and removes all tuples from the space matching the specified pattern. The operation is non-blocking. The operation will return an empty set if no elements match. |
 | Query([IPattern](IPattern-Interface))   | Retrieves the first tuple from the space, matching the specified pattern. The operation will block if no elements match. |
 | QueryP([IPattern](IPattern-Interface))   | Retrieves the first tuple from the space, matching the specified pattern. The operation is non-blocking. The operation will return null if no elements match. |
-
+| QueryAll([IPattern](IPattern-Interface))   | Retrieves all tuples from the space matching the specified pattern. The operation is non-blocking. The operation will return an empty set if no elements match. |
+| QueryAll(object[])   | Retrieves all tuples from the space matching the specified pattern. The operation is non-blocking. The operation will return an empty set if no elements match. |
 ## Explicit Interface Implementations
 
 ## Remarks
