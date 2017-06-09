@@ -16,22 +16,6 @@ System.Object
 ## Methods
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Name&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Description |
 |:------|:-------------|
-| [ISpace](ISpace-Interface).Get([IPattern](IPattern-Interface))   | Retrieves and removes the first tuple from the space, matching the specified pattern. The operation will block if no elements match. |
-| [ISpace](ISpace-Interface).Get(object[])           | Retrieves and removes  the first tuple from the space, matching the specified pattern. The operation will block if no elements match. |
-| [ISpace](ISpace-Interface).GetP([IPattern](IPattern-Interface))   | Retrieves and removes the first tuple from the space, matching the specified pattern. The operation is non-blocking. The operation will return null if no elements match. |
-| [ISpace](ISpace-Interface).GetP(object[])   | Retrieves and removes the first tuple from the space, matching the specified pattern. The operation is non-blocking. The operation will return null if no elements match. |
-| [ISpace](ISpace-Interface).GetAll([IPattern](IPattern-Interface))   | Retrieves and removes all tuples from the space matching the specified pattern. The operation is non-blocking. The operation will return an empty set if no elements match. |
-| [ISpace](ISpace-Interface).GetAll(object[])   | Retrieves and removes all tuples from the space matching the specified pattern. The operation is non-blocking. The operation will return an empty set if no elements match. |
-| [ISpace](ISpace-Interface).Query([IPattern](IPattern-Interface))   | Retrieves the first tuple from the space, matching the specified pattern. The operation will block if no elements match. |
-| QueryP([IPattern](IPattern-Interface))   | Retrieves the first tuple from the space, matching the specified pattern. The operation is non-blocking. The operation will return null if no elements match. |
-| QueryAll([IPattern](IPattern-Interface))   | Retrieves all tuples from the space matching the specified pattern. The operation is non-blocking. The operation will return an empty set if no elements match. |
-| QueryAll(object[])   | Retrieves all tuples from the space matching the specified pattern. The operation is non-blocking. The operation will return an empty set if no elements match. |
-| Put([ITuple](ITuple-Interface))   | Inserts the tuple passed as argument into the set. |
-| Put(object[])           | Inserts the tuple passed as argument into the set. |
-
-## Explicit Interface Implementations
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Name&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Description |
-|:------|:-------------|
 | Get([IPattern](IPattern-Interface))   | Retrieves and removes the first tuple from the space, matching the specified pattern. The operation will block if no elements match. |
 | Get(object[])           | Retrieves and removes  the first tuple from the space, matching the specified pattern. The operation will block if no elements match. |
 | GetP([IPattern](IPattern-Interface))   | Retrieves and removes the first tuple from the space, matching the specified pattern. The operation is non-blocking. The operation will return null if no elements match. |
@@ -44,6 +28,25 @@ System.Object
 | QueryAll(object[])   | Retrieves all tuples from the space matching the specified pattern. The operation is non-blocking. The operation will return an empty set if no elements match. |
 | Put([ITuple](ITuple-Interface))   | Inserts the tuple passed as argument into the set. |
 | Put(object[])           | Inserts the tuple passed as argument into the set. |
+
+
+## Explicit Interface Implementations
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Name&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Description |
+|:------|:-------------|
+| [ISpace](ISpace-Interface).Get([IPattern](IPattern-Interface))   | Retrieves and removes the first tuple from the space, matching the specified pattern. The operation will block if no elements match. |
+| [ISpace](ISpace-Interface).Get(object[])           | Retrieves and removes  the first tuple from the space, matching the specified pattern. The operation will block if no elements match. |
+| [ISpace](ISpace-Interface).GetP([IPattern](IPattern-Interface))   | Retrieves and removes the first tuple from the space, matching the specified pattern. The operation is non-blocking. The operation will return null if no elements match. |
+| [ISpace](ISpace-Interface).GetP(object[])   | Retrieves and removes the first tuple from the space, matching the specified pattern. The operation is non-blocking. The operation will return null if no elements match. |
+| [ISpace](ISpace-Interface).GetAll([IPattern](IPattern-Interface))   | Retrieves and removes all tuples from the space matching the specified pattern. The operation is non-blocking. The operation will return an empty set if no elements match. |
+| [ISpace](ISpace-Interface).GetAll(object[])   | Retrieves and removes all tuples from the space matching the specified pattern. The operation is non-blocking. The operation will return an empty set if no elements match. |
+| [ISpace](ISpace-Interface).Query([IPattern](IPattern-Interface))   | Retrieves the first tuple from the space, matching the specified pattern. The operation will block if no elements match. |
+| [ISpace](ISpace-Interface).QueryP([IPattern](IPattern-Interface))   | Retrieves the first tuple from the space, matching the specified pattern. The operation is non-blocking. The operation will return null if no elements match. |
+| [ISpace](ISpace-Interface).QueryAll([IPattern](IPattern-Interface))   | Retrieves all tuples from the space matching the specified pattern. The operation is non-blocking. The operation will return an empty set if no elements match. |
+| [ISpace](ISpace-Interface).QueryAll(object[])   | Retrieves all tuples from the space matching the specified pattern. The operation is non-blocking. The operation will return an empty set if no elements match. |
+| [ISpace](ISpace-Interface).Put([ITuple](ITuple-Interface))   | Inserts the tuple passed as argument into the set. |
+| [ISpace](ISpace-Interface).Put(object[])           | Inserts the tuple passed as argument into the set. |
+
+
 
 ## Remarks
 
