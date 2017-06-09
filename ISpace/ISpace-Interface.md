@@ -27,7 +27,7 @@ Represents a strongly typed set of tuples that can be access through pattern mat
 <br/>
 
 ## Remarks
-ISpace is the base interface of all spaces. ISpace implementations are either adhering to FIFO or LIFO ordering of the tuples. Regardless of the implementation locking mechanisms must be placed to ensure threadsafety.
+ISpace is the base interface of all spaces. ISpace implementations are either adhering to FIFO or LIFO ordering of the tuples. Regardless of the implementation, locking mechanisms must be placed to ensure threadsafety.
 
 <br/>
 
