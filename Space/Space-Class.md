@@ -7,7 +7,19 @@ System.Object
 public class Space : ISpace
 
 ## Constructors
+| Name | Description |
+|------|-------------|
+|      |             |
+|      |             |
+|      |             |
 
+## Methods
+
+## Explicit Interface Implementations
+
+## Remarks
+
+## Examples
 ```cs
     public Space()
     {
