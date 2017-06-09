@@ -16,14 +16,33 @@ Represents a strongly typed set of tuples that can be access through pattern mat
 <br/>
 
 ## Remarks
-ITuple is the base interface of all tuples. ISpace implementations are either adhering to FIFO or LIFO ordering of the tuples. Regardless of the implementation, locking mechanisms must be placed to ensure threadsafety.
+ITuple is the base interface of all tuples. 
 
 <br/>
 
 ## Examples
-The following example demonstrates the implementation of the ISpace interface to create a simple Space.
+The following example demonstrates the usage of ITuple when fetching data from a tuple space.
 ```cs
-    
+    static void Main(string[] args)
+    {
+        Space ts = new Space();
+
+        ts.Put("Hello world!");
+        ITuple result = ts.Query(typeof(string));
+        ts.Put(result);
+        IEnumerable<ITuple> results = ts.QueryAll(typeof(string));
+
+        foreach (ITuple tuple in results)
+        {
+            Console.WriteLine("{0}", tuple[0]);
+        }
+        Console.Read();
+    }
+    /*
+    The following is printed to the console:
+    Hello world!
+    Hello world!
+    */
 ```
 
 <br/>
