@@ -1,5 +1,5 @@
 # Space Class
-
+[[link]] asdasd
 
 Represents a strongly typed set of tuples that can be access through pattern matching. Provides methods to query and manipulate the set.
 
@@ -10,3 +10,12 @@ System.Object
 public class Space : ISpace
 
 ## Constructors
+
+```cs
+    public Space()
+    {
+        this.buckets = new Dictionary<ulong, List<ITuple>>();
+        this.bucketLocks = new Dictionary<ulong, ReaderWriterLockSlim>();
+        this.bucketAccess = new object();
+    }
+```
