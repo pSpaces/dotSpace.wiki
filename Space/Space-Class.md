@@ -15,7 +15,7 @@ public class Space : ISpace
 ## Methods
 | Name | Description |
 |------|-------------|
-|Get([IPattern](IPattern))| Retrives the first tuple from the space, matching the specified pattern.|
+|Get([IPattern](IPattern-Interface))| Retrives the first tuple from the space, matching the specified pattern.|
 
 ## Explicit Interface Implementations
 
