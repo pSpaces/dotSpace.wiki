@@ -73,11 +73,29 @@ The Space class utilizes a Readers-Writer-locking mechanism. This means that the
 
 ## Examples
 ```cs
-    public Space()
+    public class Student : AgentBase
     {
-        this.buckets = new Dictionary<ulong, List<ITuple>>();
-        this.bucketLocks = new Dictionary<ulong, ReaderWriterLockSlim>();
-        this.bucketAccess = new object();
+        public Student(string name, ISpace space) : base(name, space)
+        {
+        }
+
+        protected override void DoWork()
+        {
+            ITuple tuple = this.ts.Get(typeof(string));
+            Console.WriteLine(tuple[0]);
+            this.ts.Put(this.name, "02148");
+        }
+    }
+
+    static void Main(string[] args)
+    {
+        Space dtu = new Space();
+        dtu.Put("Hello world!");
+        AgentBase student = new Student("sxxxxxx", dtu);
+        student.Start();
+        ITuple tuple = dtu.Get(typeof(string), typeof(string));
+        Console.WriteLine(string.Format("{0} is attending course {1}", tuple[0], tuple[1]));
+        Console.Read();
     }
 ```
 
