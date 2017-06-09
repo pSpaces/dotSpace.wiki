@@ -5,6 +5,6 @@ None
 
 ## Syntax
 
-##See Also
+## See Also
 [[Space Class]]
 
