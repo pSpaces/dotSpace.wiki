@@ -1,6 +1,6 @@
 # Overview
-* [Space Methods](Space-Methods)
-* [Space Constructors](home)
-* [Space Properties](home)
+* [Space Methods](#methods)
+* [Space Constructors](#constructors)
 * [Space Examples](#examples)
+* [Space Examples](#remarks)
 
