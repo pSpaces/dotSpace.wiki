@@ -55,7 +55,7 @@ The Space class is a threadsafe data structure. It implements the [ISpace](ISpac
 <br/><br/>You can add tuples to a Space by using the **Put** methods. Conversely, tuples can be fetched through **Query**,**QueryP**, **QueryAll**, **Get**, **GetP** and **GetAll**. The tuples are inserted using FIFO ordering with respect to pattern matching. 
 <br/><br/>Please note that all variants of the **Get** operations not only fetches the tuple(s), but also removes them from the space.
 
-#### Performance Considerations
+### Performance Considerations
 
 
 <br/><br/>
