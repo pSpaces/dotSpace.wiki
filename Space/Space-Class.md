@@ -10,9 +10,12 @@ public class Space : ISpace
 | Name | Description |
 |------|-------------|
 |Space()| Initializes a new instance of the Space class that is empty.|
-|      |             |
+
 
 ## Methods
+| Name | Description |
+|------|-------------|
+|Get([IPattern](IPattern))| Retrives the first tuple from the space, matching the specified pattern.|
 
 ## Explicit Interface Implementations
 
