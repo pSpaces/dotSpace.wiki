@@ -1,6 +1,6 @@
 # Overview
-* [Space Methods](#methods)
-* [Space Remarks](#remarks)
-* [Space Examples](#examples)
+* [ISpace Methods](#methods)
+* [ISpace Remarks](#remarks)
+* [ISpace Examples](#examples)
 
 
