@@ -48,7 +48,7 @@ When fetching tuples, the underlying parition in the tuple space is searched lin
 <br/><br/>
 The Space class utilizes a Readers-Writer-locking mechanism. This means that the multiple concurrent **Query** operations is possible. Furthermore, because the underlying set is partitioned, multiple **Get** and **Put** are possible, as long they are performed on seperate partitions.
 <br/><br/>
-Fetching tuples are done by FIFO ordering with respect to the underlying partitions.
+Tuples are retrieved by FIFO ordering with respect to the underlying partitions.
 
 <br/>
 

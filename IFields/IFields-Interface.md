@@ -1,10 +1,17 @@
-Represents a strongly typed set of tuples that can be access through pattern matching. Provides methods to query and manipulate the set.
-
-## Inheritance Hierarchy
-None
+Represents a finite list of elements.
 
 ## Syntax
+```cs
+    public interface IFields
+```
+<br/>
+
+## Properties
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Name&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Description |
+|:------|:-------------|
+| Fields   | Gets or sets the array of fields contained within the entity. |
+
+<br/>
 
 ## See Also
-[Space](Space-Class)
-
+[ITuple](ITuple-Interface), [IPattern](IPattern-Interface)
