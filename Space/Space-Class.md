@@ -4,8 +4,9 @@ Represents a strongly typed set of tuples that can be access through pattern mat
 System.Object
 
 ## Syntax
-public class Space : ISpace
-
+```cs
+    public class Space : ISpace
+```
 ## Constructors
 | Name | Description |
 |------|-------------|
@@ -15,10 +16,10 @@ public class Space : ISpace
 ## Methods
 | Name | Description |
 |:------|:-------------|
-| Get([IPattern](IPattern-Interface))| Retrives the first tuple from the space, matching the specified pattern. The operation will block if not elements match. |
-| Get(object[])        | Retrives the first tuple from the space, matching the specified pattern. The operation will block if no elements match. |
-| GetP([IPattern](IPattern-Interface))| Retrives the first tuple from the space, matching the specified pattern. The operation is non-blocking. The operation will return null if no elements match. |
-| GetP(object[])| Retrives the first tuple from the space, matching the specified pattern. The operation is non-blocking. The operation will return null if no elements match. |
+| Get([IPattern](IPattern-Interface))   | Retrives the first tuple from the space, matching the specified pattern. The operation will block if not elements match. |
+| Get(object[])           | Retrives the first tuple from the space, matching the specified pattern. The operation will block if no elements match. |
+| GetP([IPattern](IPattern-Interface))   | Retrives the first tuple from the space, matching the specified pattern. The operation is non-blocking. The operation will return null if no elements match. |
+| GetP(object[])   | Retrives the first tuple from the space, matching the specified pattern. The operation is non-blocking. The operation will return null if no elements match. |
 
 ## Explicit Interface Implementations
 
