@@ -51,9 +51,13 @@ System.Object
 
 <br/><br/>
 ## Remarks
+The Space class is an threadsafe data structure. It implements the [ISpace](ISpace-Interface) interface. 
+You can add tuples to a Space by using the **Put** methods. Conversely, tuples can be fetched through **Query**,**QueryP**, **QueryAll**, **Get**, **GetP** and **GetAll**. The tuples are placed in FIFO ordering. Please note that all variants of the **Get** operations not only fetches the tuple(s), but also removes them from the space.
+
+#### Performance Considerations
+
 
 <br/><br/>
-
 ## Examples
 ```cs
     public Space()
