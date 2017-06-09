@@ -1,9 +1,9 @@
-Represents a strongly typed set of tuples that can be accessed through pattern matching. Provides methods to query and manipulate the set.
+Represents a strongly typed set of tuples that can be access through pattern matching. Provides methods to query and manipulate the set.
 
 ## Inheritance Hierarchy
 System.Object
 
-<br/>
+<br/><br/>
 ## Syntax
 ```cs
     public class Space : ISpace
