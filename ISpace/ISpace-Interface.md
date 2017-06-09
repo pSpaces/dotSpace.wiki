@@ -6,5 +6,5 @@ None
 ## Syntax
 
 ## See Also
-[[Space Class]]
+[Space](Space-Class)
 
