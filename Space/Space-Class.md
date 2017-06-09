@@ -21,6 +21,11 @@ System.Object
 | GetP([IPattern](IPattern-Interface))   | Retrives the first tuple from the space, matching the specified pattern. The operation is non-blocking. The operation will return null if no elements match. |
 | GetP(object[])   | Retrives the first tuple from the space, matching the specified pattern. The operation is non-blocking. The operation will return null if no elements match. |
 
+| GetAll([IPattern](IPattern-Interface))   | Retrives all tuples from the space matching the specified pattern. The operation is non-blocking. The operation will return an empty set if no elements match. |
+| GetAll(object[])   | Retrives all tuples from the space matching the specified pattern. The operation is non-blocking. The operation will return an empty set if no elements match. |
+
+
+
 ## Explicit Interface Implementations
 
 ## Remarks
