@@ -27,13 +27,12 @@ Represents a strongly typed set of tuples that can be access through pattern mat
 <br/>
 
 ## Remarks
-The Space class is a threadsafe data structure. It implements the [ISpace](ISpace-Interface) interface. 
-<br/><br/>You can add tuples to a Space by using the **Put** methods. Conversely, tuples can be fetched through **Query**,**QueryP**, **QueryAll**, **Get**, **GetP** and **GetAll**.  
-<br/><br/>Please note that all variants of the **Get** operations not only fetches the tuple(s), but also removes them from the space.
+ISpace is the base interface of all spaces. ISpace implementations are either adhering to FIFO or LIFO ordering of the elements.
 
 <br/>
 
 ## Examples
+The following example demonstrates the implementation of the ISpace interface to create a simple Space.
 ```cs
     public sealed class Space : ISpace
     {
@@ -210,4 +209,4 @@ The Space class is a threadsafe data structure. It implements the [ISpace](ISpac
 <br/>
 
 ## See Also
-[ISpace](ISpace-Interface), [IPattern](IPattern-Interface), [ITuple](ITuple-Interface), [Tuple](Tuple-Class)
+[Space](Space-Interface), [IPattern](IPattern-Interface), [ITuple](ITuple-Interface), [Tuple](Tuple-Class)
