@@ -61,9 +61,9 @@ The Space class is a threadsafe data structure. It implements the [ISpace](ISpac
 
 ### Performance Considerations
 The Space class utilizes an internal hashmap for partitioning. Upon insertion of a [Tuple](Tuple-Class), the hashvalue of the tuple is computed by the tuple signature. The tuple is then placed in a partition matching the hashvalue. This means that for each unique tuple signature, a partition is created. Subsequently, the searching time is reduced to the partition size. 
-<br/><br/>
 When fetching tuples, the underlying parition in the tuple space is searched linearly. The worstcase runtime is thus O(n) where *n* is number of elements in the partition.
-
+<br/><br/>
+The Space class utilizes a Readers-Writer-locking mechanism. This means that the multiple concurrent **Query** operations is possible. Furthermore, because the underlying set is partitioned, multiple **Get** and **Put** are possible, as long they are performed on seperate partitions.
 
 <br/>
 
