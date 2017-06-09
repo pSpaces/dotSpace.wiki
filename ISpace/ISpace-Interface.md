@@ -209,4 +209,4 @@ The following example demonstrates the implementation of the ISpace interface to
 <br/>
 
 ## See Also
-[Space](Space-Interface), [IPattern](IPattern-Interface), [ITuple](ITuple-Interface), [Tuple](Tuple-Class)
+[Space](Space-Class), [IPattern](IPattern-Interface), [ITuple](ITuple-Interface), [Tuple](Tuple-Class)
