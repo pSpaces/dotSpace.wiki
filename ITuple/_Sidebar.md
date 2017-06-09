@@ -1,5 +1,5 @@
 # Overview
-* [ITuple Methods](#properties)
+* [ITuple Properties](#properties)
 * [ITuple Remarks](#remarks)
 * [ITuple Examples](#examples)
 
