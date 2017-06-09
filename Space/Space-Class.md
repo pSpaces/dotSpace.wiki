@@ -3,16 +3,18 @@ Represents a strongly typed set of tuples that can be access through pattern mat
 ## Inheritance Hierarchy
 System.Object
 
+<br/><br/>
 ## Syntax
 ```cs
     public class Space : ISpace
 ```
+<br/><br/>
 ## Constructors
 | Name | Description |
 |------|-------------|
 |Space()| Initializes a new instance of the Space class that is empty.|
 
-
+<br/><br/>
 ## Methods
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Name&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Description |
 |:------|:-------------|
@@ -29,7 +31,7 @@ System.Object
 | Put([ITuple](ITuple-Interface))   | Inserts the tuple passed as argument into the set. |
 | Put(object[])           | Inserts the tuple passed as argument into the set. |
 
-<br/><br/><br/>
+<br/><br/>
 
 ## Explicit Interface Implementations
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Name&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Description |
@@ -47,10 +49,10 @@ System.Object
 | [ISpace](ISpace-Interface).Put([ITuple](ITuple-Interface))   | Inserts the tuple passed as argument into the [ISpace](ISpace-Interface). |
 | [ISpace](ISpace-Interface).Put(object[])           | Inserts the tuple passed as argument into the [ISpace](ISpace-Interface). |
 
-
-
+<br/><br/>
 ## Remarks
 
+<br/><br/>
 ## Examples
 ```cs
     public Space()
@@ -61,5 +63,6 @@ System.Object
     }
 ```
 
+<br/><br/>
 ## See Also
 [ISpace](ISpace-Interface)
