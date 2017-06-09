@@ -3,7 +3,6 @@ Represents a strongly typed set of tuples that can be access through pattern mat
 ## Inheritance Hierarchy
 System.Object
 
-<br/>
 
 ## Syntax
 ```cs
