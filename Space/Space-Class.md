@@ -3,18 +3,21 @@ Represents a strongly typed set of tuples that can be access through pattern mat
 ## Inheritance Hierarchy
 System.Object
 
-<br/><br/>
+<br/>
+
 ## Syntax
 ```cs
     public class Space : ISpace
 ```
 <br/>
+
 ## Constructors
 | Name | Description |
 |------|-------------|
-|Space()| Initializes a new instance of the Space class that is empty.|
+|Space()| Initializes a new instance of the Space class that is empty.| 
 
 <br/>
+
 ## Methods
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Name&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Description |
 |:------|:-------------|
@@ -31,7 +34,7 @@ System.Object
 | Put([ITuple](ITuple-Interface))   | Inserts the tuple passed as argument into the set. |
 | Put(object[])           | Inserts the tuple passed as argument into the set. |
 
-<br/><br/>
+<br/>
 
 ## Explicit Interface Implementations
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Name&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Description |
@@ -49,7 +52,8 @@ System.Object
 | [ISpace](ISpace-Interface).Put([ITuple](ITuple-Interface))   | Inserts the tuple passed as argument into the [ISpace](ISpace-Interface). |
 | [ISpace](ISpace-Interface).Put(object[])           | Inserts the tuple passed as argument into the [ISpace](ISpace-Interface). |
 
-<br/><br/>
+<br/>
+
 ## Remarks
 The Space class is a threadsafe data structure. It implements the [ISpace](ISpace-Interface) interface. 
 <br/><br/>You can add tuples to a Space by using the **Put** methods. Conversely, tuples can be fetched through **Query**,**QueryP**, **QueryAll**, **Get**, **GetP** and **GetAll**. The tuples are inserted using FIFO ordering with respect to pattern matching. 
@@ -57,8 +61,7 @@ The Space class is a threadsafe data structure. It implements the [ISpace](ISpac
 
 ### Performance Considerations
 
-
-<br/><br/>
+<br/>
 ## Examples
 ```cs
     public Space()
@@ -69,6 +72,6 @@ The Space class is a threadsafe data structure. It implements the [ISpace](ISpac
     }
 ```
 
-<br/><br/>
+<br/>
 ## See Also
 [ISpace](ISpace-Interface)
