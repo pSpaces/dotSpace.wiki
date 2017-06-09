@@ -1,5 +1,3 @@
-[[ISpace Interface]]
-
 Represents a strongly typed set of tuples that can be access through pattern matching. Provides methods to query and manipulate the set.
 
 ## Inheritance Hierarchy
@@ -18,3 +16,6 @@ public class Space : ISpace
         this.bucketAccess = new object();
     }
 ```
+
+##See Also
+[[ISpace Interface]]
