@@ -40,7 +40,7 @@ System.Object
 
 ## Remarks
 The Space class is a threadsafe data structure. It implements the [ISpace](ISpace-Interface) interface. 
-<br/><br/>You can add tuples to a Space by using the **Put** methods. Conversely, tuples can be fetched through **Query**,**QueryP**, **QueryAll**, **Get**, **GetP** and **GetAll**. Fetching tuples are done using FIFO ordering with respect to pattern matching. 
+<br/><br/>You can add tuples to a Space by using the **Put** methods. Conversely, tuples can be fetched through **Query**,**QueryP**, **QueryAll**, **Get**, **GetP** and **GetAll**.  
 <br/><br/>Please note that all variants of the **Get** operations not only fetches the tuple(s), but also removes them from the space.
 
 ### Performance Considerations
@@ -48,6 +48,8 @@ The Space class utilizes an internal hashmap for partitioning. Upon insertion of
 When fetching tuples, the underlying parition in the tuple space is searched linearly. The worstcase runtime is thus O(n) where *n* is number of elements in the partition.
 <br/><br/>
 The Space class utilizes a Readers-Writer-locking mechanism. This means that the multiple concurrent **Query** operations is possible. Furthermore, because the underlying set is partitioned, multiple **Get** and **Put** are possible, as long they are performed on seperate partitions.
+<br/><br/>
+Fetching tuples are done by FIFO ordering with respect to the underlying partitions.
 
 <br/>
 
@@ -77,7 +79,9 @@ The Space class utilizes a Readers-Writer-locking mechanism. This means that the
         Console.WriteLine(string.Format("{0} is attending course {1}", tuple[0], tuple[1]));
         Console.Read();
     }
+
     /*
+    The following is printed to the console:
     Hello world!
     sxxxxxx is attending course 02148
     */
