@@ -1,4 +1,4 @@
-# Pages
-* [Space Methods](home)
+# Overview
+* [Space Methods](Space-Methods)
 * [Space Constructors](home)
 * [Space Properties](home)
