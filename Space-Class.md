@@ -10,4 +10,3 @@ System.Object
 public class Space : ISpace
 
 ## Constructors
-this is a test
