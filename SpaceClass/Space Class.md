@@ -18,4 +18,4 @@ public class Space : ISpace
 ```
 
 ## See Also
-[[ISpace](ISpace Interface)]
+[ISpace test](#ISpace Interface)
