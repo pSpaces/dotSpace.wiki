@@ -1,4 +1,4 @@
-Represents a strongly typed set of tuples that can be access through pattern matching. 
+Represents a finite list of elements that can be used to represent a data item.
 
 ## Syntax
 ```cs
