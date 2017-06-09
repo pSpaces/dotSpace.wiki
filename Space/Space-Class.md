@@ -31,7 +31,7 @@ System.Object
 
 
 ## Explicit Interface Implementations
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Name&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Description |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Name&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Description |
 |:------|:-------------|
 | [ISpace](ISpace-Interface).Get([IPattern](IPattern-Interface))   | Retrieves and removes the first tuple from the space, matching the specified pattern. The operation will block if no elements match. |
 | [ISpace](ISpace-Interface).Get(object[])           | Retrieves and removes  the first tuple from the space, matching the specified pattern. The operation will block if no elements match. |
