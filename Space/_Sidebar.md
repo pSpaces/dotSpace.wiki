@@ -2,5 +2,5 @@
 * [Space Methods](Space-Methods)
 * [Space Constructors](home)
 * [Space Properties](home)
-* [Space Examples](#examples)
+* [Space Examples](Space-Methods#examples)
 
