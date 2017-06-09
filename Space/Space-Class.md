@@ -8,13 +8,13 @@ System.Object
 ```cs
     public class Space : ISpace
 ```
-<br/><br/>
+<br/>
 ## Constructors
 | Name | Description |
 |------|-------------|
 |Space()| Initializes a new instance of the Space class that is empty.|
 
-<br/><br/>
+<br/>
 ## Methods
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Name&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Description |
 |:------|:-------------|
