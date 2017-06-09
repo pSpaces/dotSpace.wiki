@@ -74,5 +74,6 @@ The Space class is a threadsafe data structure. It implements the [ISpace](ISpac
 ```
 
 <br/>
+
 ## See Also
 [ISpace](ISpace-Interface)
