@@ -62,6 +62,7 @@ The Space class is a threadsafe data structure. It implements the [ISpace](ISpac
 ### Performance Considerations
 
 <br/>
+
 ## Examples
 ```cs
     public Space()
