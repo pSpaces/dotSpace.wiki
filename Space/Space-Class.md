@@ -77,6 +77,10 @@ The Space class utilizes a Readers-Writer-locking mechanism. This means that the
         Console.WriteLine(string.Format("{0} is attending course {1}", tuple[0], tuple[1]));
         Console.Read();
     }
+    /*
+    Hello world!
+    sxxxxxx is attending course 02148
+    */
 ```
 
 <br/>
