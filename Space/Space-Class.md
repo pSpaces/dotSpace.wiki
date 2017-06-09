@@ -14,7 +14,7 @@ System.Object
 
 
 ## Methods
-| &nbsp;&nbsp;&nbsp;Name | Description |
+| &lt;Name | Description |
 |:------|:-------------|
 | Get([IPattern](IPattern-Interface))   | Retrives the first tuple from the space, matching the specified pattern. The operation will block if not elements match. |
 | Get(object[])           | Retrives the first tuple from the space, matching the specified pattern. The operation will block if no elements match. |
