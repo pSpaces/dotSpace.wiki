@@ -1,5 +1,5 @@
 # Space Class
-[[home]]
+[[ISpaceInterface]]
 
 Represents a strongly typed set of tuples that can be access through pattern matching. Provides methods to query and manipulate the set.
 
