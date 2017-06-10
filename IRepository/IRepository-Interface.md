@@ -11,7 +11,7 @@ Represents a strongly typed set of tuples that can be access through pattern mat
 |:------|:-------------|
 | Get(string, [IPattern](IPattern-Interface))   | Retrieves and removes the first tuple from the target space matching the specified pattern. The operation will block if no elements match. |
 | Get(string, object[])           | Retrieves and removes the first tuple from the target space matching the specified pattern. The operation will block if no elements match. |
-| GetP(string,[IPattern](IPattern-Interface))   | Retrieves and removes the first tuple from the target space matching the specified pattern. The operation is non-blocking. The operation will return null if no elements match. |
+| GetP(string, [IPattern](IPattern-Interface))   | Retrieves and removes the first tuple from the target space matching the specified pattern. The operation is non-blocking. The operation will return null if no elements match. |
 | GetP(string, object[])   | Retrieves and removes the first tuple from the target space matching the specified pattern. The operation is non-blocking. The operation will return null if no elements match. |
 | GetAll(string, [IPattern](IPattern-Interface))   | Retrieves and removes all tuples from the target space matching the specified pattern. The operation is non-blocking. The operation will return an empty set if no elements match. |
 | GetAll(string, object[])   | Retrieves and removes all tuples from the target space matching the specified pattern. The operation is non-blocking. The operation will return an empty set if no elements match. |
