@@ -6,7 +6,7 @@ System.Object
 
 ## Syntax
 ```cs
-    public abstract class SpaceRepository : IRepository
+    public abstract class RepositoryBase : IRepository
 ```
 <br/>
 
