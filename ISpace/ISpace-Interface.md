@@ -36,25 +36,12 @@ The following example demonstrates the implementation of the ISpace interface to
 ```cs
     public sealed class Space : ISpace
     {
-        /////////////////////////////////////////////////////////////////////////////////////////////
-        #region // Fields
-
         private readonly List<ITuple> elements;
-
-        #endregion
-
-        /////////////////////////////////////////////////////////////////////////////////////////////
-        #region // Constructors
 
         public Space()
         {
             this.elements = new List<ITuple>();
         }
-
-        #endregion
-
-        /////////////////////////////////////////////////////////////////////////////////////////////
-        #region // Public Methods
 
         public ITuple Get(IPattern pattern)
         {
@@ -67,7 +54,6 @@ The following example demonstrates the implementation of the ISpace interface to
             {
                 t = this.WaitUntilMatch(values);
                 this.elements.Remove(t);
-                Monitor.PulseAll(this.elements);
             }
             return t;
         }
@@ -82,7 +68,6 @@ The following example demonstrates the implementation of the ISpace interface to
             {
                 t = this.Find(pattern);
                 this.elements.Remove(t);
-                Monitor.PulseAll(this.elements);
             }
             return t;
         }
@@ -97,7 +82,6 @@ The following example demonstrates the implementation of the ISpace interface to
             {
                 t = this.FindAll(values);
                 t.Apply(x => this.elements.Remove(x));
-                Monitor.PulseAll(this.elements);
             }
             return t;
         }
@@ -111,7 +95,6 @@ The following example demonstrates the implementation of the ISpace interface to
             lock (this.elements)
             {
                 t = this.WaitUntilMatch(pattern);
-                Monitor.PulseAll(this.elements);
             }
             return t;
         }
@@ -125,7 +108,6 @@ The following example demonstrates the implementation of the ISpace interface to
             lock (this.elements)
             {
                 t = this.Find(pattern);
-                Monitor.PulseAll(this.elements);
             }
             return t;
         }
@@ -139,7 +121,6 @@ The following example demonstrates the implementation of the ISpace interface to
             lock (this.elements)
             {
                 t = this.FindAll(values);
-                Monitor.PulseAll(this.elements);
             }
             return t;
         }
@@ -156,17 +137,11 @@ The following example demonstrates the implementation of the ISpace interface to
             }
         }
 
-        #endregion
-
-        /////////////////////////////////////////////////////////////////////////////////////////////
-        #region // Private Methods
-
         private ITuple WaitUntilMatch(object[] pattern)
         {
             ITuple t;
             while (((t = this.Find(pattern)) == null))
             {
-                Monitor.PulseAll(this.elements);
                 Monitor.Wait(this.elements);
             }
             return t;
@@ -200,9 +175,7 @@ The following example demonstrates the implementation of the ISpace interface to
             }
 
             return result;
-        } 
-
-        #endregion
+        }
     }
 ```
 
