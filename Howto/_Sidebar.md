@@ -1,6 +1,7 @@
 # Contents
-[Getting started](Getting-started)<br/>
-[Creating a new project](Creating-a-new-project)<br/>
+[Getting started](#Getting-started)<br/>
+[Creating a new project](#Creating-a-new-project)<br/>
+[Testing the setup](#Testing-the-setup)<br/>
 
 ## Overview
 * [FifoSpace Class](FifoSpace-Class)

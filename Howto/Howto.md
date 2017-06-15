@@ -1,5 +1,3 @@
-# Howto #
-
 This tutorial will guide you to setup your environment so you can use dotSpaces for your very own project.
 
 ### Getting started
