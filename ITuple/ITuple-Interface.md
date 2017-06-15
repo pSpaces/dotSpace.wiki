@@ -1,23 +1,25 @@
-Represents a finite list of elements that can be used to represent a data item.
+Provides the primitives required to define a tuple.<br/>
+
+## Inheritance Hierarchy
+Object
+<br/>
 
 ## Syntax
 ```cs
-    public interface ITuple : IFields
+public abstract interface ITuple : IFields
 ```
 <br/>
 
 ## Properties
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Name&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Description |
-|:------|:-------------|
-| Size   | Gets the cardinality of the ITuple. |
-| Item[Int32]   | Gets or sets the field at the specified index. |
-| [IFields](IFields-Interface).Fields   | Gets or sets the array of fields contained within the tuple. |
+|Name&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|Description|
+|:---|:---|
+|Size|Returns the size of the tuple.|
+|Item[Int32]|Gets or sets the i'th element of the tuple.|
 
 <br/>
 
 ## Remarks
 ITuple is the base interface of all tuples. 
-
 <br/>
 
 ## Examples
@@ -44,8 +46,10 @@ The following example demonstrates the usage of ITuple when fetching data from a
     Hello world!
     */
 ```
-
 <br/>
 
 ## See Also
-[IFields](IFields-Interface), [Tuple](Tuple-Class)
+[IFields](IFields-Interface)
+<br/>
+
+

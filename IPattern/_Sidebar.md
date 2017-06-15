@@ -1,6 +1,7 @@
 # Overview
-* [IPattern Properties](#properties)
-* [IPattern Remarks](#remarks)
-* [IPattern Examples](#examples)
 
+[IPattern-Interface](#inheritance-hierarchy)
+[IPattern-Interface](#syntax)
+[IPattern-Interface](#properties)
+[IPattern-Interface](#see-also)
 

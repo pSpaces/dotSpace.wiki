@@ -1,6 +1,9 @@
 # Overview
-* [ISpace Methods](#methods)
-* [ISpace Remarks](#remarks)
-* [ISpace Examples](#examples)
 
+[ISpace-Interface](#inheritance-hierarchy)
+[ISpace-Interface](#syntax)
+[ISpace-Interface](#methods)
+[ISpace-Interface](#remarks)
+[ISpace-Interface](#examples)
+[ISpace-Interface](#see-also)
 
