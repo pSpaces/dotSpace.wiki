@@ -7,9 +7,9 @@ or a message. Tuples can represent, for example, GPS coordinates<br/>
 <center><50&#176; 18'00”N, 120&#176; 30'0”W></center><br/>
 dates<br/>
 <center><1984, "September", 13></center><br/>
-user credentials<br/>
-<center><"Alice", 1234></center><br/>
-groceries missing in the fridge<br/>
+user credentials</br>
+<center><"Alice", 1234></center></br>
+groceries missing in the fridge</br>
 <center><"milk"></center><br/>
 and so on.<br/><br/>
 
