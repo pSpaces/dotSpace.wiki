@@ -7,15 +7,15 @@ or a message. Tuples can represent, for example, GPS coordinates<br/>
 <center><50&#176; 18'00”N, 120&#176; 30'0”W></center><br/>
 dates
 
-<center><1984, "September", 13></center>
+<center><1984, 'September', 13></center>
 
 user credentials
 
-<center><"Alice", 1234></center>
+<center><'Alice', 1234></center>
 
 groceries missing in the fridge
 
-<center><"milk"></center><br/>
+<center><'milk'></center><br/>
 and so on.<br/><br/>
 
 A *tuple space* is a collection of tuples. In general, the term collection has
