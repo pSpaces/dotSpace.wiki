@@ -64,6 +64,4 @@ using System;
 Compile and run the program. You should hopefully see the following message in the console window: "Hello world!". 
 If not, contact a TA or the teacher.
 
-**You are now ready to work with dotSpace**
-
-## 
+**You are now ready to work with dotSpace!**
