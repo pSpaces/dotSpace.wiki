@@ -12,7 +12,8 @@ user credentials<br/>
 groceries missing in the fridge<br/>
 <center><"milk"></center><br/>
 and so on.<br/><br/>
-A * tuple space * is a collection of tuples. In general, the term collection has
+
+A *tuplespace* is a collection of tuples. In general, the term collection has
 to be understood in the more general sense. However, the traditional interpretation
 is to consider the simple case of unordered collections of tuples, i.e.
 multisets of tuples. This is precisely what we shall consider in this chapter.
@@ -33,4 +34,4 @@ of elements does not matter.
 
 
 
-Exempt from *"Lafuente, A. L., (January 2, 2017) Teaching material for 02148 “Introduction to Coordination in Distributed Applications”, Technical University of Denmark"*
+Exempt from *"Lafuente, A. L., (January 2, 2017), Teaching material for 02148 “Introduction to Coordination in Distributed Applications”, Technical University of Denmark"*
