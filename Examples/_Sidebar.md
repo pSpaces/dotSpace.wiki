@@ -3,7 +3,7 @@
 * [Howto](Howto)
 
 # Contents
-* [Example1 - Hello world](#example1-hello-world)
+* [Example1 - Hello world](#example1---hello-world)
 
 # Overview
 * [FifoSpace Class](FifoSpace-Class)
