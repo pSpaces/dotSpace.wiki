@@ -4,7 +4,7 @@
 
 # Contents
 * [Getting started](#getting-started)
-* [Creating a new project](#creating-a-new-project)
+* [Creating a new project](#creating-a-new-project-with-visual-studio-using-dotSpaces)
 * [Testing the setup](#testing-the-setup)
 
 # Overview
