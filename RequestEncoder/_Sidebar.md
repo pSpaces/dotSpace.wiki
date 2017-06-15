@@ -1,4 +1,3 @@
 # Overview
 
-[RequestEncoder Methods](#methods)
-
+[RequestEncoder Methods](#methods)<br/>

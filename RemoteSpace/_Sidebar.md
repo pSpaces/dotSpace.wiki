@@ -1,5 +1,3 @@
 # Overview
 
-[RemoteSpace Methods](#methods)
-[RemoteSpace Examples](#examples)
-
+[RemoteSpace Methods](#methods)<br/>[RemoteSpace Examples](#examples)<br/>

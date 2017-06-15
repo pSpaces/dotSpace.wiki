@@ -1,4 +1,3 @@
 # Overview
 
-[AgentBase Methods](#methods)
-
+[AgentBase Methods](#methods)<br/>

@@ -1,4 +1,3 @@
 # Overview
 
-[ResponseEncoder Methods](#methods)
-
+[ResponseEncoder Methods](#methods)<br/>

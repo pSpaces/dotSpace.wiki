@@ -1,6 +1,3 @@
 # Overview
 
-[RepositoryBase Methods](#methods)
-[RepositoryBase Remarks](#remarks)
-[RepositoryBase Examples](#examples)
-
+[RepositoryBase Methods](#methods)<br/>[RepositoryBase Remarks](#remarks)<br/>[RepositoryBase Examples](#examples)<br/>

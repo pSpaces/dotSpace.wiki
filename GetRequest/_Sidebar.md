@@ -1,4 +1,3 @@
 # Overview
 
-[GetRequest Properties](#properties)
-
+[GetRequest Properties](#properties)<br/>

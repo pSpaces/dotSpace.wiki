@@ -1,4 +1,3 @@
 # Overview
 
-[EncoderBase Methods](#methods)
-
+[EncoderBase Methods](#methods)<br/>

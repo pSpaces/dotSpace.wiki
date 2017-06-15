@@ -1,4 +1,3 @@
 # Overview
 
-[IWriteRequest Properties](#properties)
-
+[IWriteRequest Properties](#properties)<br/>

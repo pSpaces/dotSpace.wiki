@@ -1,6 +1,3 @@
 # Overview
 
-[SpaceRepository Methods](#methods)
-[SpaceRepository Remarks](#remarks)
-[SpaceRepository Examples](#examples)
-
+[SpaceRepository Methods](#methods)<br/>[SpaceRepository Remarks](#remarks)<br/>[SpaceRepository Examples](#examples)<br/>

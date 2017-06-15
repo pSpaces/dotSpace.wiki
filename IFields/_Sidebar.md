@@ -1,6 +1,3 @@
 # Overview
 
-[IFields Properties](#properties)
-[IFields Remarks](#remarks)
-[IFields Examples](#examples)
-
+[IFields Properties](#properties)<br/>[IFields Remarks](#remarks)<br/>[IFields Examples](#examples)<br/>

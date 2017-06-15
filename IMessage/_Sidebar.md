@@ -1,4 +1,3 @@
 # Overview
 
-[IMessage Properties](#properties)
-
+[IMessage Properties](#properties)<br/>

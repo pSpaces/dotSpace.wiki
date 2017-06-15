@@ -1,4 +1,3 @@
 # Overview
 
-[MessageBase Properties](#properties)
-
+[MessageBase Properties](#properties)<br/>

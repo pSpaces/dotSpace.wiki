@@ -1,4 +1,3 @@
 # Overview
 
-[Conn Methods](#methods)
-
+[Conn Methods](#methods)<br/>

@@ -1,4 +1,3 @@
 # Overview
 
-[IResult Properties](#properties)
-
+[IResult Properties](#properties)<br/>

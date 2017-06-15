@@ -1,4 +1,3 @@
 # Overview
 
-[GateBase Methods](#methods)
-
+[GateBase Methods](#methods)<br/>

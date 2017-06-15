@@ -1,4 +1,3 @@
 # Overview
 
-[IPattern Properties](#properties)
-
+[IPattern Properties](#properties)<br/>

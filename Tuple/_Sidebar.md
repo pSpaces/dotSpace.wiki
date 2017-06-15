@@ -1,4 +1,3 @@
 # Overview
 
-[Tuple Properties](#properties)
-
+[Tuple Properties](#properties)<br/>

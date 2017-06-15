@@ -1,4 +1,3 @@
 # Overview
 
-[IGate Methods](#methods)
-
+[IGate Methods](#methods)<br/>

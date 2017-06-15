@@ -1,4 +1,3 @@
 # Overview
 
-[MessageQueue Methods](#methods)
-
+[MessageQueue Methods](#methods)<br/>

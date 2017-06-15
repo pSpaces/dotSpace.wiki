@@ -1,4 +1,3 @@
 # Overview
 
-[Protocol Members](#members)
-
+[Protocol Members](#members)<br/>

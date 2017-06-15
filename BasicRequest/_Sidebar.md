@@ -1,4 +1,3 @@
 # Overview
 
-[BasicRequest Properties](#properties)
-
+[BasicRequest Properties](#properties)<br/>

@@ -1,4 +1,3 @@
 # Overview
 
-[OperationMap Methods](#methods)
-
+[OperationMap Methods](#methods)<br/>

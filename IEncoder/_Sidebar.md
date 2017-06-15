@@ -1,4 +1,3 @@
 # Overview
 
-[IEncoder Methods](#methods)
-
+[IEncoder Methods](#methods)<br/>

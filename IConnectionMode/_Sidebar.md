@@ -1,4 +1,3 @@
 # Overview
 
-[IConnectionMode Methods](#methods)
-
+[IConnectionMode Methods](#methods)<br/>

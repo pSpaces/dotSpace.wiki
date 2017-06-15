@@ -1,4 +1,3 @@
 # Overview
 
-[Push Methods](#methods)
-
+[Push Methods](#methods)<br/>

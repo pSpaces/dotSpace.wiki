@@ -1,4 +1,3 @@
 # Overview
 
-[ActionType Members](#members)
-
+[ActionType Members](#members)<br/>

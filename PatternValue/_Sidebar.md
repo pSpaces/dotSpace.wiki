@@ -1,4 +1,3 @@
 # Overview
 
-[PatternValue Properties](#properties)
-
+[PatternValue Properties](#properties)<br/>

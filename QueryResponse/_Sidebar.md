@@ -1,4 +1,3 @@
 # Overview
 
-[QueryResponse Properties](#properties)
-
+[QueryResponse Properties](#properties)<br/>

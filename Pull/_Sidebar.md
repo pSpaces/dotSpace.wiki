@@ -1,4 +1,3 @@
 # Overview
 
-[Pull Methods](#methods)
-
+[Pull Methods](#methods)<br/>

@@ -1,4 +1,3 @@
 # Overview
 
-[LifoSpace Methods](#methods)
-
+[LifoSpace Methods](#methods)<br/>

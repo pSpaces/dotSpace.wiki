@@ -1,4 +1,3 @@
 # Overview
 
-[IReadRequest Properties](#properties)
-
+[IReadRequest Properties](#properties)<br/>

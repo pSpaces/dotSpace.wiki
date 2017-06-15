@@ -1,4 +1,3 @@
 # Overview
 
-[BasicResponse Properties](#properties)
-
+[BasicResponse Properties](#properties)<br/>

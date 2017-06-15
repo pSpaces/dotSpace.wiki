@@ -1,4 +1,3 @@
 # Overview
 
-[IEnumerableResult Properties](#properties)
-
+[IEnumerableResult Properties](#properties)<br/>

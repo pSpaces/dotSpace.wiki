@@ -1,4 +1,3 @@
 # Overview
 
-[PatternBinding Properties](#properties)
-
+[PatternBinding Properties](#properties)<br/>

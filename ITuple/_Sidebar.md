@@ -1,6 +1,3 @@
 # Overview
 
-[ITuple Properties](#properties)
-[ITuple Remarks](#remarks)
-[ITuple Examples](#examples)
-
+[ITuple Properties](#properties)<br/>[ITuple Remarks](#remarks)<br/>[ITuple Examples](#examples)<br/>

@@ -1,4 +1,3 @@
 # Overview
 
-[IProtocol Methods](#methods)
-
+[IProtocol Methods](#methods)<br/>

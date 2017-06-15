@@ -1,4 +1,3 @@
 # Overview
 
-[GateFactory Methods](#methods)
-
+[GateFactory Methods](#methods)<br/>

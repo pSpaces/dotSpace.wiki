@@ -1,6 +1,3 @@
 # Overview
 
-[FifoSpace Methods](#methods)
-[FifoSpace Remarks](#remarks)
-[FifoSpace Examples](#examples)
-
+[FifoSpace Methods](#methods)<br/>[FifoSpace Remarks](#remarks)<br/>[FifoSpace Examples](#examples)<br/>

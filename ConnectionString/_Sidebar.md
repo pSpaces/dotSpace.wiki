@@ -1,4 +1,3 @@
 # Overview
 
-[ConnectionString Properties](#properties)
-
+[ConnectionString Properties](#properties)<br/>

@@ -1,4 +1,3 @@
 # Overview
 
-[GetPResponse Properties](#properties)
-
+[GetPResponse Properties](#properties)<br/>

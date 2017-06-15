@@ -1,5 +1,3 @@
 # Overview
 
-[IRepository Methods](#methods)
-[IRepository Remarks](#remarks)
-
+[IRepository Methods](#methods)<br/>[IRepository Remarks](#remarks)<br/>

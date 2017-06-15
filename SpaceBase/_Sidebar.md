@@ -1,4 +1,3 @@
 # Overview
 
-[SpaceBase Methods](#methods)
-
+[SpaceBase Methods](#methods)<br/>

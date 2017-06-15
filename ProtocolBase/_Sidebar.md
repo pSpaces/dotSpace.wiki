@@ -1,4 +1,3 @@
 # Overview
 
-[ProtocolBase Methods](#methods)
-
+[ProtocolBase Methods](#methods)<br/>
