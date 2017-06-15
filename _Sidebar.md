@@ -1,5 +1,6 @@
 ## Contents
 * [Howto](Howto)
+* [Basics](Basics)
 * [Examples](Examples)
 
 ## Overview

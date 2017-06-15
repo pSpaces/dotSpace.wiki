@@ -1,5 +1,6 @@
 # Main 
 * [Home](home)
+* [Basics](Basics)
 * [Examples](Examples)
 
 # Contents

@@ -1,6 +1,7 @@
 # Main 
 * [Home](home)
 * [Howto](Howto)
+* [Basics](Basics)
 
 # Contents
 * [Example1 - Hello world](#example1---hello-world)
