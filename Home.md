@@ -11,7 +11,7 @@ dates
 
 user credentials
 
-<center><'Alice', 1234></center>
+<'Alice', 1234>
 
 groceries missing in the fridge
 
