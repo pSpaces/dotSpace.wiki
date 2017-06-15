@@ -4,10 +4,10 @@
 ### What is a tuple space?
 A tuple is a finite list of elements that can be used to represent a data item
 or a message. Tuples can represent, for example, GPS coordinates<br/>
-<p align="center"><50&#176; 18'00”N, 120&#176; 30'0”W></p><br/>
+<p align="center">&lt;50&#176; 18'00”N, 120&#176; 30'0”W&gt;</p><br/>
 dates
 
-<p align="center"><1984, 'September', 13></p>
+<p align="center">&lt;1984, 'September', 13&gt;</p>
 
 user credentials
 
@@ -15,7 +15,7 @@ user credentials
 
 groceries missing in the fridge
 
-<p align="center"><'milk'></p>
+<p align="center">&lt;'milk'&gt;</p>
 
 and so on.<br/><br/>
 
