@@ -3,9 +3,7 @@
 * [Howto](Howto)
 
 # Contents
-* [Getting started](#getting-started)
-* [Creating a new project](#creating-a-new-project)
-* [Testing the setup](#testing-the-setup)
+* [Example1 - Hello world](#example1-hello-world)
 
 # Overview
 * [FifoSpace Class](FifoSpace-Class)

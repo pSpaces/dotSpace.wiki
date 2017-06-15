@@ -5,3 +5,5 @@ You download the complete source and recompile it yourself.
 It can be obtained from the following link: <a href="https://github.com/pSpaces/dotSpace/releases">Latest-release</a>.
 
 
+### Example1 Hello World
+This example show how to setup a simple hello world application using dotSpace.
