@@ -1,5 +1,6 @@
 # Contents
-[IConnectionMode Methods](#methods)<br/>
+[Getting started](Getting-started)<br/>
+[Creating a new project](Creating-a-new-project)<br/>
 
 ## Overview
 * [FifoSpace Class](FifoSpace-Class)

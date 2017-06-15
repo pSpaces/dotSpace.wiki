@@ -35,7 +35,8 @@ The following section will illustrate how to get started with dotSpaces using Vi
 
 9) Browse to where you have unzipped the binaries and select the *dotSpace.dll*.
 
-**To test that you have completed the above steps correctly, replace the existing *class* Program with the one below.**
+### Testing the setup
+To test that you have completed the above steps correctly, replace the existing *class* Program with the one below.
 
 ```cs
     class Program
