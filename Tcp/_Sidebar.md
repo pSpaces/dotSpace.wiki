@@ -1,7 +1,7 @@
 # Overview
 
-[Tcp-Class](#inheritance-hierarchy)
-[Tcp-Class](#syntax)
-[Tcp-Class](#methods)
-[Tcp-Class](#see-also)
+[Tcp Inheritance Hierarchy](#inheritance-hierarchy)
+[Tcp Syntax](#syntax)
+[Tcp Methods](#methods)
+[Tcp See Also](#see-also)
 

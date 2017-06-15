@@ -1,7 +1,7 @@
 # Overview
 
-[SpaceBase-Class](#inheritance-hierarchy)
-[SpaceBase-Class](#syntax)
-[SpaceBase-Class](#methods)
-[SpaceBase-Class](#see-also)
+[SpaceBase Inheritance Hierarchy](#inheritance-hierarchy)
+[SpaceBase Syntax](#syntax)
+[SpaceBase Methods](#methods)
+[SpaceBase See Also](#see-also)
 

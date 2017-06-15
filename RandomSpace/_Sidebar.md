@@ -1,7 +1,7 @@
 # Overview
 
-[RandomSpace-Class](#inheritance-hierarchy)
-[RandomSpace-Class](#syntax)
-[RandomSpace-Class](#methods)
-[RandomSpace-Class](#see-also)
+[RandomSpace Inheritance Hierarchy](#inheritance-hierarchy)
+[RandomSpace Syntax](#syntax)
+[RandomSpace Methods](#methods)
+[RandomSpace See Also](#see-also)
 

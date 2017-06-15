@@ -1,7 +1,7 @@
 # Overview
 
-[Udp-Class](#inheritance-hierarchy)
-[Udp-Class](#syntax)
-[Udp-Class](#methods)
-[Udp-Class](#see-also)
+[Udp Inheritance Hierarchy](#inheritance-hierarchy)
+[Udp Syntax](#syntax)
+[Udp Methods](#methods)
+[Udp See Also](#see-also)
 

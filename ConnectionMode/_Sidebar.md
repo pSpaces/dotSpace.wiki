@@ -1,6 +1,6 @@
 # Overview
 
-[ConnectionMode-Enum](#inheritance-hierarchy)
-[ConnectionMode-Enum](#syntax)
-[ConnectionMode-Enum](#members)
+[ConnectionMode Inheritance Hierarchy](#inheritance-hierarchy)
+[ConnectionMode Syntax](#syntax)
+[ConnectionMode Members](#members)
 

@@ -1,6 +1,6 @@
 # Overview
 
-[ConnectionString-Class](#inheritance-hierarchy)
-[ConnectionString-Class](#syntax)
-[ConnectionString-Class](#properties)
+[ConnectionString Inheritance Hierarchy](#inheritance-hierarchy)
+[ConnectionString Syntax](#syntax)
+[ConnectionString Properties](#properties)
 

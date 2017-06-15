@@ -1,7 +1,7 @@
 # Overview
 
-[Pull-Class](#inheritance-hierarchy)
-[Pull-Class](#syntax)
-[Pull-Class](#methods)
-[Pull-Class](#see-also)
+[Pull Inheritance Hierarchy](#inheritance-hierarchy)
+[Pull Syntax](#syntax)
+[Pull Methods](#methods)
+[Pull See Also](#see-also)
 

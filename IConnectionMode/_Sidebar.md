@@ -1,7 +1,7 @@
 # Overview
 
-[IConnectionMode-Interface](#inheritance-hierarchy)
-[IConnectionMode-Interface](#syntax)
-[IConnectionMode-Interface](#methods)
-[IConnectionMode-Interface](#see-also)
+[IConnectionMode Inheritance Hierarchy](#inheritance-hierarchy)
+[IConnectionMode Syntax](#syntax)
+[IConnectionMode Methods](#methods)
+[IConnectionMode See Also](#see-also)
 

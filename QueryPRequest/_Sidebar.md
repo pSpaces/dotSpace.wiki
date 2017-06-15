@@ -1,7 +1,7 @@
 # Overview
 
-[QueryPRequest-Class](#inheritance-hierarchy)
-[QueryPRequest-Class](#syntax)
-[QueryPRequest-Class](#properties)
-[QueryPRequest-Class](#see-also)
+[QueryPRequest Inheritance Hierarchy](#inheritance-hierarchy)
+[QueryPRequest Syntax](#syntax)
+[QueryPRequest Properties](#properties)
+[QueryPRequest See Also](#see-also)
 

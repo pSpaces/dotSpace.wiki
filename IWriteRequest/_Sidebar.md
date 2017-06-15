@@ -1,6 +1,6 @@
 # Overview
 
-[IWriteRequest-Interface](#inheritance-hierarchy)
-[IWriteRequest-Interface](#syntax)
-[IWriteRequest-Interface](#properties)
+[IWriteRequest Inheritance Hierarchy](#inheritance-hierarchy)
+[IWriteRequest Syntax](#syntax)
+[IWriteRequest Properties](#properties)
 

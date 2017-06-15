@@ -1,7 +1,7 @@
 # Overview
 
-[OperationMap-Class](#inheritance-hierarchy)
-[OperationMap-Class](#syntax)
-[OperationMap-Class](#methods)
-[OperationMap-Class](#see-also)
+[OperationMap Inheritance Hierarchy](#inheritance-hierarchy)
+[OperationMap Syntax](#syntax)
+[OperationMap Methods](#methods)
+[OperationMap See Also](#see-also)
 

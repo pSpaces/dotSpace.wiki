@@ -1,7 +1,7 @@
 # Overview
 
-[Push-Class](#inheritance-hierarchy)
-[Push-Class](#syntax)
-[Push-Class](#methods)
-[Push-Class](#see-also)
+[Push Inheritance Hierarchy](#inheritance-hierarchy)
+[Push Syntax](#syntax)
+[Push Methods](#methods)
+[Push See Also](#see-also)
 

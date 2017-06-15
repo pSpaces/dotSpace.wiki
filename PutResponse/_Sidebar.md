@@ -1,7 +1,7 @@
 # Overview
 
-[PutResponse-Class](#inheritance-hierarchy)
-[PutResponse-Class](#syntax)
-[PutResponse-Class](#properties)
-[PutResponse-Class](#see-also)
+[PutResponse Inheritance Hierarchy](#inheritance-hierarchy)
+[PutResponse Syntax](#syntax)
+[PutResponse Properties](#properties)
+[PutResponse See Also](#see-also)
 

@@ -1,6 +1,6 @@
 # Overview
 
-[Protocol-Enum](#inheritance-hierarchy)
-[Protocol-Enum](#syntax)
-[Protocol-Enum](#members)
+[Protocol Inheritance Hierarchy](#inheritance-hierarchy)
+[Protocol Syntax](#syntax)
+[Protocol Members](#members)
 

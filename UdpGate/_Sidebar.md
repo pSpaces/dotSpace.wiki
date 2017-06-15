@@ -1,7 +1,7 @@
 # Overview
 
-[UdpGate-Class](#inheritance-hierarchy)
-[UdpGate-Class](#syntax)
-[UdpGate-Class](#methods)
-[UdpGate-Class](#see-also)
+[UdpGate Inheritance Hierarchy](#inheritance-hierarchy)
+[UdpGate Syntax](#syntax)
+[UdpGate Methods](#methods)
+[UdpGate See Also](#see-also)
 

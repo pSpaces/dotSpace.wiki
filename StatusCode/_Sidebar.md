@@ -1,6 +1,6 @@
 # Overview
 
-[StatusCode-Enum](#inheritance-hierarchy)
-[StatusCode-Enum](#syntax)
-[StatusCode-Enum](#members)
+[StatusCode Inheritance Hierarchy](#inheritance-hierarchy)
+[StatusCode Syntax](#syntax)
+[StatusCode Members](#members)
 

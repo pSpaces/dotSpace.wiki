@@ -1,6 +1,6 @@
 # Overview
 
-[IReadRequest-Interface](#inheritance-hierarchy)
-[IReadRequest-Interface](#syntax)
-[IReadRequest-Interface](#properties)
+[IReadRequest Inheritance Hierarchy](#inheritance-hierarchy)
+[IReadRequest Syntax](#syntax)
+[IReadRequest Properties](#properties)
 

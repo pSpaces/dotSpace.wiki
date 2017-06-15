@@ -1,7 +1,7 @@
 # Overview
 
-[BasicResponse-Class](#inheritance-hierarchy)
-[BasicResponse-Class](#syntax)
-[BasicResponse-Class](#properties)
-[BasicResponse-Class](#see-also)
+[BasicResponse Inheritance Hierarchy](#inheritance-hierarchy)
+[BasicResponse Syntax](#syntax)
+[BasicResponse Properties](#properties)
+[BasicResponse See Also](#see-also)
 

@@ -1,7 +1,7 @@
 # Overview
 
-[RequestEncoder-Class](#inheritance-hierarchy)
-[RequestEncoder-Class](#syntax)
-[RequestEncoder-Class](#methods)
-[RequestEncoder-Class](#see-also)
+[RequestEncoder Inheritance Hierarchy](#inheritance-hierarchy)
+[RequestEncoder Syntax](#syntax)
+[RequestEncoder Methods](#methods)
+[RequestEncoder See Also](#see-also)
 

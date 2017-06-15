@@ -1,7 +1,7 @@
 # Overview
 
-[GateFactory-Class](#inheritance-hierarchy)
-[GateFactory-Class](#syntax)
-[GateFactory-Class](#methods)
-[GateFactory-Class](#see-also)
+[GateFactory Inheritance Hierarchy](#inheritance-hierarchy)
+[GateFactory Syntax](#syntax)
+[GateFactory Methods](#methods)
+[GateFactory See Also](#see-also)
 

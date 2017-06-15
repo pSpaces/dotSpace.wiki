@@ -1,7 +1,7 @@
 # Overview
 
-[TcpGate-Class](#inheritance-hierarchy)
-[TcpGate-Class](#syntax)
-[TcpGate-Class](#methods)
-[TcpGate-Class](#see-also)
+[TcpGate Inheritance Hierarchy](#inheritance-hierarchy)
+[TcpGate Syntax](#syntax)
+[TcpGate Methods](#methods)
+[TcpGate See Also](#see-also)
 

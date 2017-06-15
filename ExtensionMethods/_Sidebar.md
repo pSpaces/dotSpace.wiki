@@ -1,5 +1,5 @@
 # Overview
 
-[ExtensionMethods-Class](#inheritance-hierarchy)
-[ExtensionMethods-Class](#syntax)
+[ExtensionMethods Inheritance Hierarchy](#inheritance-hierarchy)
+[ExtensionMethods Syntax](#syntax)
 

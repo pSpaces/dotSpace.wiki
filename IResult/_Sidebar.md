@@ -1,6 +1,6 @@
 # Overview
 
-[IResult-Interface](#inheritance-hierarchy)
-[IResult-Interface](#syntax)
-[IResult-Interface](#properties)
+[IResult Inheritance Hierarchy](#inheritance-hierarchy)
+[IResult Syntax](#syntax)
+[IResult Properties](#properties)
 

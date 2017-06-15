@@ -1,7 +1,7 @@
 # Overview
 
-[Tuple-Class](#inheritance-hierarchy)
-[Tuple-Class](#syntax)
-[Tuple-Class](#properties)
-[Tuple-Class](#see-also)
+[Tuple Inheritance Hierarchy](#inheritance-hierarchy)
+[Tuple Syntax](#syntax)
+[Tuple Properties](#properties)
+[Tuple See Also](#see-also)
 

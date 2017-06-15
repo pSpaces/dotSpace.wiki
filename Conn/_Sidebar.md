@@ -1,7 +1,7 @@
 # Overview
 
-[Conn-Class](#inheritance-hierarchy)
-[Conn-Class](#syntax)
-[Conn-Class](#methods)
-[Conn-Class](#see-also)
+[Conn Inheritance Hierarchy](#inheritance-hierarchy)
+[Conn Syntax](#syntax)
+[Conn Methods](#methods)
+[Conn See Also](#see-also)
 

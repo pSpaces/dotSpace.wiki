@@ -1,7 +1,7 @@
 # Overview
 
-[ProtocolBase-Class](#inheritance-hierarchy)
-[ProtocolBase-Class](#syntax)
-[ProtocolBase-Class](#methods)
-[ProtocolBase-Class](#see-also)
+[ProtocolBase Inheritance Hierarchy](#inheritance-hierarchy)
+[ProtocolBase Syntax](#syntax)
+[ProtocolBase Methods](#methods)
+[ProtocolBase See Also](#see-also)
 

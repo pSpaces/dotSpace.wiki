@@ -1,8 +1,8 @@
 # Overview
 
-[IRepository-Interface](#inheritance-hierarchy)
-[IRepository-Interface](#syntax)
-[IRepository-Interface](#methods)
-[IRepository-Interface](#remarks)
-[IRepository-Interface](#see-also)
+[IRepository Inheritance Hierarchy](#inheritance-hierarchy)
+[IRepository Syntax](#syntax)
+[IRepository Methods](#methods)
+[IRepository Remarks](#remarks)
+[IRepository See Also](#see-also)
 

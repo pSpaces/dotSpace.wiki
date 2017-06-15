@@ -1,7 +1,7 @@
 # Overview
 
-[IOperationMap-Interface](#inheritance-hierarchy)
-[IOperationMap-Interface](#syntax)
-[IOperationMap-Interface](#methods)
-[IOperationMap-Interface](#see-also)
+[IOperationMap Inheritance Hierarchy](#inheritance-hierarchy)
+[IOperationMap Syntax](#syntax)
+[IOperationMap Methods](#methods)
+[IOperationMap See Also](#see-also)
 

@@ -1,7 +1,7 @@
 # Overview
 
-[GateBase-Class](#inheritance-hierarchy)
-[GateBase-Class](#syntax)
-[GateBase-Class](#methods)
-[GateBase-Class](#see-also)
+[GateBase Inheritance Hierarchy](#inheritance-hierarchy)
+[GateBase Syntax](#syntax)
+[GateBase Methods](#methods)
+[GateBase See Also](#see-also)
 

@@ -1,7 +1,7 @@
 # Overview
 
-[PutRequest-Class](#inheritance-hierarchy)
-[PutRequest-Class](#syntax)
-[PutRequest-Class](#properties)
-[PutRequest-Class](#see-also)
+[PutRequest Inheritance Hierarchy](#inheritance-hierarchy)
+[PutRequest Syntax](#syntax)
+[PutRequest Properties](#properties)
+[PutRequest See Also](#see-also)
 

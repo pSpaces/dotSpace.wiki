@@ -1,7 +1,7 @@
 # Overview
 
-[QueryAllResponse-Class](#inheritance-hierarchy)
-[QueryAllResponse-Class](#syntax)
-[QueryAllResponse-Class](#properties)
-[QueryAllResponse-Class](#see-also)
+[QueryAllResponse Inheritance Hierarchy](#inheritance-hierarchy)
+[QueryAllResponse Syntax](#syntax)
+[QueryAllResponse Properties](#properties)
+[QueryAllResponse See Also](#see-also)
 

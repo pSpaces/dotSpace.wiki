@@ -1,7 +1,7 @@
 # Overview
 
-[AgentBase-Class](#inheritance-hierarchy)
-[AgentBase-Class](#syntax)
-[AgentBase-Class](#methods)
-[AgentBase-Class](#see-also)
+[AgentBase Inheritance Hierarchy](#inheritance-hierarchy)
+[AgentBase Syntax](#syntax)
+[AgentBase Methods](#methods)
+[AgentBase See Also](#see-also)
 

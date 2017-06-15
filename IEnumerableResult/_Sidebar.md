@@ -1,6 +1,6 @@
 # Overview
 
-[IEnumerableResult-Interface](#inheritance-hierarchy)
-[IEnumerableResult-Interface](#syntax)
-[IEnumerableResult-Interface](#properties)
+[IEnumerableResult Inheritance Hierarchy](#inheritance-hierarchy)
+[IEnumerableResult Syntax](#syntax)
+[IEnumerableResult Properties](#properties)
 

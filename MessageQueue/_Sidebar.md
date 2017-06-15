@@ -1,7 +1,7 @@
 # Overview
 
-[MessageQueue-Class](#inheritance-hierarchy)
-[MessageQueue-Class](#syntax)
-[MessageQueue-Class](#methods)
-[MessageQueue-Class](#see-also)
+[MessageQueue Inheritance Hierarchy](#inheritance-hierarchy)
+[MessageQueue Syntax](#syntax)
+[MessageQueue Methods](#methods)
+[MessageQueue See Also](#see-also)
 

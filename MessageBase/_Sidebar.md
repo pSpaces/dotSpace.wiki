@@ -1,7 +1,7 @@
 # Overview
 
-[MessageBase-Class](#inheritance-hierarchy)
-[MessageBase-Class](#syntax)
-[MessageBase-Class](#properties)
-[MessageBase-Class](#see-also)
+[MessageBase Inheritance Hierarchy](#inheritance-hierarchy)
+[MessageBase Syntax](#syntax)
+[MessageBase Properties](#properties)
+[MessageBase See Also](#see-also)
 

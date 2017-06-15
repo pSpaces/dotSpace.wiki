@@ -1,9 +1,9 @@
 # Overview
 
-[FifoSpace-Class](#inheritance-hierarchy)
-[FifoSpace-Class](#syntax)
-[FifoSpace-Class](#methods)
-[FifoSpace-Class](#remarks)
-[FifoSpace-Class](#examples)
-[FifoSpace-Class](#see-also)
+[FifoSpace Inheritance Hierarchy](#inheritance-hierarchy)
+[FifoSpace Syntax](#syntax)
+[FifoSpace Methods](#methods)
+[FifoSpace Remarks](#remarks)
+[FifoSpace Examples](#examples)
+[FifoSpace See Also](#see-also)
 

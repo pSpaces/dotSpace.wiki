@@ -1,7 +1,7 @@
 # Overview
 
-[IEncoder-Interface](#inheritance-hierarchy)
-[IEncoder-Interface](#syntax)
-[IEncoder-Interface](#methods)
-[IEncoder-Interface](#see-also)
+[IEncoder Inheritance Hierarchy](#inheritance-hierarchy)
+[IEncoder Syntax](#syntax)
+[IEncoder Methods](#methods)
+[IEncoder See Also](#see-also)
 

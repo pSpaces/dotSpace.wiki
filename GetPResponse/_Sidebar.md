@@ -1,7 +1,7 @@
 # Overview
 
-[GetPResponse-Class](#inheritance-hierarchy)
-[GetPResponse-Class](#syntax)
-[GetPResponse-Class](#properties)
-[GetPResponse-Class](#see-also)
+[GetPResponse Inheritance Hierarchy](#inheritance-hierarchy)
+[GetPResponse Syntax](#syntax)
+[GetPResponse Properties](#properties)
+[GetPResponse See Also](#see-also)
 

@@ -1,7 +1,7 @@
 # Overview
 
-[QueryAllRequest-Class](#inheritance-hierarchy)
-[QueryAllRequest-Class](#syntax)
-[QueryAllRequest-Class](#properties)
-[QueryAllRequest-Class](#see-also)
+[QueryAllRequest Inheritance Hierarchy](#inheritance-hierarchy)
+[QueryAllRequest Syntax](#syntax)
+[QueryAllRequest Properties](#properties)
+[QueryAllRequest See Also](#see-also)
 

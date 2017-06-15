@@ -1,7 +1,7 @@
 # Overview
 
-[GetRequest-Class](#inheritance-hierarchy)
-[GetRequest-Class](#syntax)
-[GetRequest-Class](#properties)
-[GetRequest-Class](#see-also)
+[GetRequest Inheritance Hierarchy](#inheritance-hierarchy)
+[GetRequest Syntax](#syntax)
+[GetRequest Properties](#properties)
+[GetRequest See Also](#see-also)
 

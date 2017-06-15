@@ -1,6 +1,6 @@
 # Overview
 
-[PatternValue-Class](#inheritance-hierarchy)
-[PatternValue-Class](#syntax)
-[PatternValue-Class](#properties)
+[PatternValue Inheritance Hierarchy](#inheritance-hierarchy)
+[PatternValue Syntax](#syntax)
+[PatternValue Properties](#properties)
 

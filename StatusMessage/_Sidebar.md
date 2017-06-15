@@ -1,5 +1,5 @@
 # Overview
 
-[StatusMessage-Class](#inheritance-hierarchy)
-[StatusMessage-Class](#syntax)
+[StatusMessage Inheritance Hierarchy](#inheritance-hierarchy)
+[StatusMessage Syntax](#syntax)
 

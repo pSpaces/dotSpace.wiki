@@ -1,6 +1,6 @@
 # Overview
 
-[IMessage-Interface](#inheritance-hierarchy)
-[IMessage-Interface](#syntax)
-[IMessage-Interface](#properties)
+[IMessage Inheritance Hierarchy](#inheritance-hierarchy)
+[IMessage Syntax](#syntax)
+[IMessage Properties](#properties)
 

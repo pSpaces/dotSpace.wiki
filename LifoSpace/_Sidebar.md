@@ -1,7 +1,7 @@
 # Overview
 
-[LifoSpace-Class](#inheritance-hierarchy)
-[LifoSpace-Class](#syntax)
-[LifoSpace-Class](#methods)
-[LifoSpace-Class](#see-also)
+[LifoSpace Inheritance Hierarchy](#inheritance-hierarchy)
+[LifoSpace Syntax](#syntax)
+[LifoSpace Methods](#methods)
+[LifoSpace See Also](#see-also)
 

@@ -1,6 +1,6 @@
 # Overview
 
-[ActionType-Enum](#inheritance-hierarchy)
-[ActionType-Enum](#syntax)
-[ActionType-Enum](#members)
+[ActionType Inheritance Hierarchy](#inheritance-hierarchy)
+[ActionType Syntax](#syntax)
+[ActionType Members](#members)
 

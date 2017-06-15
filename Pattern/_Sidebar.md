@@ -1,7 +1,7 @@
 # Overview
 
-[Pattern-Class](#inheritance-hierarchy)
-[Pattern-Class](#syntax)
-[Pattern-Class](#properties)
-[Pattern-Class](#see-also)
+[Pattern Inheritance Hierarchy](#inheritance-hierarchy)
+[Pattern Syntax](#syntax)
+[Pattern Properties](#properties)
+[Pattern See Also](#see-also)
 

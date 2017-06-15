@@ -1,7 +1,7 @@
 # Overview
 
-[ResponseEncoder-Class](#inheritance-hierarchy)
-[ResponseEncoder-Class](#syntax)
-[ResponseEncoder-Class](#methods)
-[ResponseEncoder-Class](#see-also)
+[ResponseEncoder Inheritance Hierarchy](#inheritance-hierarchy)
+[ResponseEncoder Syntax](#syntax)
+[ResponseEncoder Methods](#methods)
+[ResponseEncoder See Also](#see-also)
 

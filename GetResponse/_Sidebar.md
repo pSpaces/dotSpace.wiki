@@ -1,7 +1,7 @@
 # Overview
 
-[GetResponse-Class](#inheritance-hierarchy)
-[GetResponse-Class](#syntax)
-[GetResponse-Class](#properties)
-[GetResponse-Class](#see-also)
+[GetResponse Inheritance Hierarchy](#inheritance-hierarchy)
+[GetResponse Syntax](#syntax)
+[GetResponse Properties](#properties)
+[GetResponse See Also](#see-also)
 

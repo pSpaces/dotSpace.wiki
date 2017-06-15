@@ -1,7 +1,7 @@
 # Overview
 
-[IPattern-Interface](#inheritance-hierarchy)
-[IPattern-Interface](#syntax)
-[IPattern-Interface](#properties)
-[IPattern-Interface](#see-also)
+[IPattern Inheritance Hierarchy](#inheritance-hierarchy)
+[IPattern Syntax](#syntax)
+[IPattern Properties](#properties)
+[IPattern See Also](#see-also)
 

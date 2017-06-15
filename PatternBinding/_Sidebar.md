@@ -1,6 +1,6 @@
 # Overview
 
-[PatternBinding-Class](#inheritance-hierarchy)
-[PatternBinding-Class](#syntax)
-[PatternBinding-Class](#properties)
+[PatternBinding Inheritance Hierarchy](#inheritance-hierarchy)
+[PatternBinding Syntax](#syntax)
+[PatternBinding Properties](#properties)
 

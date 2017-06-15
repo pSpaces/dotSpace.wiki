@@ -1,9 +1,9 @@
 # Overview
 
-[SpaceRepository-Class](#inheritance-hierarchy)
-[SpaceRepository-Class](#syntax)
-[SpaceRepository-Class](#methods)
-[SpaceRepository-Class](#remarks)
-[SpaceRepository-Class](#examples)
-[SpaceRepository-Class](#see-also)
+[SpaceRepository Inheritance Hierarchy](#inheritance-hierarchy)
+[SpaceRepository Syntax](#syntax)
+[SpaceRepository Methods](#methods)
+[SpaceRepository Remarks](#remarks)
+[SpaceRepository Examples](#examples)
+[SpaceRepository See Also](#see-also)
 

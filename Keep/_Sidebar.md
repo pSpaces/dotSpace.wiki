@@ -1,7 +1,7 @@
 # Overview
 
-[Keep-Class](#inheritance-hierarchy)
-[Keep-Class](#syntax)
-[Keep-Class](#methods)
-[Keep-Class](#see-also)
+[Keep Inheritance Hierarchy](#inheritance-hierarchy)
+[Keep Syntax](#syntax)
+[Keep Methods](#methods)
+[Keep See Also](#see-also)
 

@@ -1,5 +1,5 @@
 # Overview
 
-[TypeConverter-Class](#inheritance-hierarchy)
-[TypeConverter-Class](#syntax)
+[TypeConverter Inheritance Hierarchy](#inheritance-hierarchy)
+[TypeConverter Syntax](#syntax)
 

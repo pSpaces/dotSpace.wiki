@@ -1,9 +1,9 @@
 # Overview
 
-[RepositoryBase-Class](#inheritance-hierarchy)
-[RepositoryBase-Class](#syntax)
-[RepositoryBase-Class](#methods)
-[RepositoryBase-Class](#remarks)
-[RepositoryBase-Class](#examples)
-[RepositoryBase-Class](#see-also)
+[RepositoryBase Inheritance Hierarchy](#inheritance-hierarchy)
+[RepositoryBase Syntax](#syntax)
+[RepositoryBase Methods](#methods)
+[RepositoryBase Remarks](#remarks)
+[RepositoryBase Examples](#examples)
+[RepositoryBase See Also](#see-also)
 

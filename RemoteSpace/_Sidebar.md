@@ -1,8 +1,8 @@
 # Overview
 
-[RemoteSpace-Class](#inheritance-hierarchy)
-[RemoteSpace-Class](#syntax)
-[RemoteSpace-Class](#methods)
-[RemoteSpace-Class](#examples)
-[RemoteSpace-Class](#see-also)
+[RemoteSpace Inheritance Hierarchy](#inheritance-hierarchy)
+[RemoteSpace Syntax](#syntax)
+[RemoteSpace Methods](#methods)
+[RemoteSpace Examples](#examples)
+[RemoteSpace See Also](#see-also)
 

@@ -1,7 +1,7 @@
 # Overview
 
-[IGate-Interface](#inheritance-hierarchy)
-[IGate-Interface](#syntax)
-[IGate-Interface](#methods)
-[IGate-Interface](#see-also)
+[IGate Inheritance Hierarchy](#inheritance-hierarchy)
+[IGate Syntax](#syntax)
+[IGate Methods](#methods)
+[IGate See Also](#see-also)
 
