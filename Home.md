@@ -1,5 +1,5 @@
 
-#Tuple Spaces and All That#
+# Tuple Spaces and All That #
 
 ## What is a tuple space?
 A tuple is a finite list of elements that can be used to represent a data item
@@ -11,8 +11,8 @@ user credentials<br/>
 <center><"Alice", 1234></center><br/>
 groceries missing in the fridge<br/>
 <center><"milk"></center><br/>
-and so on.
-A *tuple space* is a collection of tuples. In general, the term collection has
+and so on.<br/><br/>
+A * tuple space * is a collection of tuples. In general, the term collection has
 to be understood in the more general sense. However, the traditional interpretation
 is to consider the simple case of unordered collections of tuples, i.e.
 multisets of tuples. This is precisely what we shall consider in this chapter.
