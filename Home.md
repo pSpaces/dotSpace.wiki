@@ -19,7 +19,7 @@ groceries missing in the fridge
 
 and so on.<br/><br/>
 
-A *tuple space* is a collection of tuples. In general, the term collection has
+A **_tuple space_** is a collection of tuples. In general, the term collection has
 to be understood in the more general sense. However, the traditional interpretation
 is to consider the simple case of unordered collections of tuples, i.e.
 multisets of tuples. Recall that a multiset differs from a set in that an element can appear more
@@ -27,3 +27,7 @@ than once. It is worth to remark that a multiset differs from a list in that the
 of elements does not matter.
 
 **The above is an exempt from** _"Lafuente, A. L., (January 2, 2017), Teaching material for 02148 “Introduction to Coordination in Distributed Applications”, Technical University of Denmark"_
+
+### How to get started
+Please follow the guide [Howto](Howto) seen in the overview to the right to setup the environment.
+
