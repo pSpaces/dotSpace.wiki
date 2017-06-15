@@ -1,5 +1,6 @@
 ## Contents
-* [FifoSpace Class](FifoSpace-Class)
+* [Howto](Howto)
+* [Examples](Examples)
 ## Overview
 * [FifoSpace Class](FifoSpace-Class)
 * [LifoSpace Class](FifoSpace-Class)
