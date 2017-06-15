@@ -5,7 +5,7 @@
 A tuple is a finite list of elements that can be used to represent a data item
 or a message. Tuples can represent, for example, GPS coordinates
 <center><50&#176; 18'00”N, 120&#176; 30'0”W></center><br/>
-<left-align>dates<left-align/><br/>
+dates
 <center><1984, "September", 13></center><br/>
 user credentials
 <center><"Alice", 1234></center><br/>
