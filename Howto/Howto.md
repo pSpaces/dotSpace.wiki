@@ -9,19 +9,21 @@ However, you must download the source in order to work with the examples.
 
 ### Creating a new project with Visual Studio using dotSpaces
 The following section will illustrate how to get started with dotSpaces using Visual Studio 2015. Please note that minor discrepancies might be possible with Visual Studio 2017.
-1) Start Vistual Studio
+    1. Start Vistual Studio
 
-2) Select 'File' -> 'New' -> 'Project'
+    2. Select 'File' -> 'New' -> 'Project'
 
 ![alttext](Images/newproject1.png)
 
-A window opens and prompts you to select a project type::
+**A window opens and prompts you to select a project type:**
 
-3) In the left pane, select Visual C# -> Windows. Then in the right pane select 'Console Application'
+    3. In the left pane, select Visual C# -> Windows. Then in the right pane select 'Console Application'
 
 ![alttext](Images/newproject2.png)
 
-4) Name your project. e.g. 'Hello World'
-5) Select a suitable path for storing your project.
-6) Select a name for your solution. e.g. 'TupleSpaces-101'
+    4. Name your project. e.g. 'Hello World'
+    5. Select a suitable path for storing your project
+    6. Select a name for your solution. e.g. 'TupleSpaces-101'
+
+    
 ## 
