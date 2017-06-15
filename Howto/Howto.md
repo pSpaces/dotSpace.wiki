@@ -4,7 +4,7 @@ This tutorial will guide you to setup your environment so you can use dotSpaces 
 
 ### Getting started
 
-https://api.github.com/pSpaces/dotSpace/releases/latest
+https://api.github.com/pSpaces/dotSpace/releases
 ### Creating a new project with Visual Studio using dotSpaces
 
 ## 
