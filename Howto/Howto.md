@@ -16,7 +16,7 @@ The following section will illustrate how to get started with dotSpaces using Vi
 
 ![alttext](Images/newproject1.png)
 
-**A window opens and prompts you to select a project type:**
+**A window opens and prompts you to select a project type.**
 
 3) In the left pane, select *Visual C#* &rarr; *Windows*, then in the right pane select *Console Application*
 
@@ -26,5 +26,44 @@ The following section will illustrate how to get started with dotSpaces using Vi
 5) Select a suitable path for storing your project
 6) Select a name for your solution. e.g. 'TupleSpaces-101'
 
+**You have now created a simple console application, in order to proceed with dotSpaces we need to add a reference to the binaries.**
+
+7) To the right in the *Solution Explorer* pane, expand the project. 
+8) Then right click on the *References* and select *Add Reference*.
+
+![alttext](Images/addreference.png)
+
+9) Browse to where you have unzipped the binaries and select the *dotSpace.dll*.
+
+**To test that you have completed the above steps correctly, replace the existing *class* Program with the one below.**
+
+```cs
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            FifoSpace dtu = new FifoSpace();
+            dtu.Put("Hello world!");
+            ITuple tuple = dtu.Get(typeof(string));
+            Console.WriteLine(string.Format("{0}", tuple[0]));
+            Console.Read();
+        }
+    }
+```
+
+**We also need to specify the namespaces that we access. This is done at the top of the source file.**
+
+```cs
+using dotSpace.Interfaces;
+using dotSpace.Objects.Spaces;
+using System;
+
+
+```
+
+Compile and run the program. You should hopefully see the following message in the console window: "Hello world!". 
+If not, contact a TA or the teacher.
+
+**You are now ready to work with dotSpace**
 
 ## 
