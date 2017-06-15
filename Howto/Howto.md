@@ -10,7 +10,7 @@ However, you must download the source in order to work with the examples.
 ### Creating a new project with Visual Studio using dotSpaces
 The following section will illustrate how to get started with dotSpaces using Visual Studio 2015. Please note that minor discrepancies might be possible with Visual Studio 2017.
 1) Start Vistual Studio
-![alttext](../Images/newproject1.png)
+![alttext](https://github.com/pSpaces/dotSpace/wiki/Images/newproject1.png)
 
 
 2) Select 'File' -> 'New' -> 'Project'
