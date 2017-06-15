@@ -1,4 +1,3 @@
-Welcome to the dotSpace wiki!
+Welcome to the dotSpaces wiki!
 
-http://www.markdowntutorial.com/
-
+For an indepth guide on how to setup the environment and use dotSpaces please refer to [Howto](Howto)
