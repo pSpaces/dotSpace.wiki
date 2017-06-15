@@ -11,11 +11,12 @@ dates
 
 user credentials
 
-<p align="center"><'Alice', 1234></p>
+<p align="center">&lt;'Alice', 1234&gt;</p>
 
 groceries missing in the fridge
 
-<p align="center"><'milk'></p><br/>
+<p align="center"><'milk'></p>
+
 and so on.<br/><br/>
 
 A *tuple space* is a collection of tuples. In general, the term collection has
