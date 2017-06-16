@@ -31,11 +31,11 @@ public abstract interface ISpace
 <br/>
 
 ## Remarks
-ISpace is the base interface of all spaces. ISpace implementations are either adhering to FIFO or LIFO ordering of the tuples. Regardless of the implementation, locking mechanisms must be placed to ensure threadsafety.
+ISpace is the base interface of all spaces. ISpace implementations are either adhering to FIFO, LIFO or Random ordering of the tuples. Regardless of the implementation, locking mechanisms must be placed to ensure threadsafety.
 <br/>
 
 ## Examples
-The following example demonstrates the implementation of the ISpace interface to create a simple Space.
+The following example demonstrates a concretization of the ISpace interface to create a simple Space.
 ```cs
     public sealed class Space : ISpace
     {

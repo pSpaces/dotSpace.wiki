@@ -81,7 +81,7 @@ The following example shows how the ordering effect transactions when using a FI
     <7>
     <8>
     <9>
-*/
+    */
 ```
 <br/>
 
