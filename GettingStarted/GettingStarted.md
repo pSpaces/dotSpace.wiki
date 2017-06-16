@@ -9,9 +9,9 @@ However, if you are running on Linux or Max then you have to rely on *mono*, whe
 You are even able to develop crossplatform, as both Visual Studio and MonoDevelop integrate seamlessly. I.E. developing a project on Windows using Visual Studio is fully executable on a Mac using MonoDevelop and Mono.
 
 The following links can be used for downloading the development environment:<br/>
-[MonoDevelop](http://www.monodevelop.com)<br/>
-[Visual Studio for Linux/Mac](https://www.visualstudio.com/vs/visual-studio-mac)<br/>
-[Visual Studio for Windows](https://cn.inside.dtu.dk/cnnet/Software)<br/>
+* [MonoDevelop](http://www.monodevelop.com)
+* [Visual Studio for Linux/Mac](https://www.visualstudio.com/vs/visual-studio-mac)
+* [Visual Studio for Windows](https://cn.inside.dtu.dk/cnnet/Software)
 
 ### Creating a new project with Visual Studio using dotSpaces
 The following section will illustrate how to get started with dotSpaces using Visual Studio 2015. Please note that minor discrepancies might be possible with Visual Studio 2017.
