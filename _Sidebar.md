@@ -1,5 +1,5 @@
 ## Contents
-* [Howto](Howto)
+* [Getting Started](getting-started)
 * [Basics](Basics)
 * [Examples](Examples)
 

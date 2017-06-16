@@ -1,6 +1,6 @@
 # Main 
 * [Home](home)
-* [Howto](Howto)
+* [Getting Started](getting-started)
 * [Basics](Basics)
 
 # Contents

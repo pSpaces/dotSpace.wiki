@@ -1,9 +1,12 @@
 This tutorial will guide you to setup your environment so you can use dotSpaces for your very own project.
-
-### Getting started
-You can chose to either work directly with the binaries, or download the complete source and recompile it yourself.
+You can chose to either work directly with the binaries, or download the complete source and compile it yourself.
 Both can be obtained from the following link: <a href="https://github.com/pSpaces/dotSpace/releases">Latest-release</a>.
 However, you must download the source in order to work with the examples.
+
+## Using dotSpaces with Windows, Linux and Mac
+You are free to chose from either Vistual Studio or MonoDevelop. Both are free and run on all platforms.
+However, if you are running on Linux or Max then you have to rely on *mono*, whereas Windows natively runs .NET and can optionally run Mono.
+You are even able to develop crossplatform, as both Visual Studio and MonoDevelop integrate seamlessly. I.E. developing a project on Windows using Visual Studio is fully executable on a Mac using MonoDevelop and Mono.
 
 ### Creating a new project with Visual Studio using dotSpaces
 The following section will illustrate how to get started with dotSpaces using Visual Studio 2015. Please note that minor discrepancies might be possible with Visual Studio 2017.
