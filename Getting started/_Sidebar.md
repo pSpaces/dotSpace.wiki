@@ -5,7 +5,7 @@
 
 # Contents
 * [Platform support](#using-dotspaces-with-windows-linux-and-mac)
-* [Creating a new project](#creating-a-new-project-with-visual-studio-using-dotspaces)
+* [Creating a new project](#creating-a-new-project-using-dotspaces)
 * [Testing the setup](#testing-the-setup)
 
 # Overview

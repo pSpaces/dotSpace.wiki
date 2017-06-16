@@ -13,8 +13,8 @@ The following links can be used for downloading the development environment:<br/
 * [Visual Studio for Linux/Mac](https://www.visualstudio.com/vs/visual-studio-mac)
 * [Visual Studio for Windows](https://cn.inside.dtu.dk/cnnet/Software)
 
-### Creating a new project with Visual Studio using dotSpaces
-The following section will illustrate how to get started with dotSpaces using Visual Studio 2015. Please note that minor discrepancies might occur with different versions of Visual Studio.
+### Creating a new project using dotSpaces
+The following section will illustrate how to get started with dotSpaces using Visual Studio 2015. Please note that minor discrepancies might occur with different versions of Visual Studio. This tutorial should also be somewhat applicable with MonoDevelop.
 
 1) Start Vistual Studio 
 
