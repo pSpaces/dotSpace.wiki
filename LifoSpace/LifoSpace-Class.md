@@ -50,6 +50,7 @@ public sealed class LifoSpace : SpaceBase, ISpace
         }
         Console.Read();
     }
+    
     /*
     The following is printed to the console:
     Putting and getting tuple's using LIFO ordering:
