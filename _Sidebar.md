@@ -6,6 +6,8 @@
 ## Overview
 * [FifoSpace Class](FifoSpace-Class)
 * [LifoSpace Class](FifoSpace-Class)
+* [Tuple Class](Tuple-Class)
+* [Pattern Class](Pattern-Class)
 * [RandomSpace Class](RandomSpace-Class)
 * [AgentBase Class](AgentBase-Class)
 * [RemoteSpace Class](RemoteSpace-Class)
