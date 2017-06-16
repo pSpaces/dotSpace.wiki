@@ -30,10 +30,6 @@ public sealed class RemoteSpace : ISpace
 
 <br/>
 
-## Examples
-test
-<br/>
-
 ## See Also
 [ISpace](ISpace-Interface), [IPattern](IPattern-Interface), [ITuple](ITuple-Interface)
 <br/>
