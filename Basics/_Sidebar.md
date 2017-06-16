@@ -1,6 +1,6 @@
 # Main 
 * [Home](home)
-* [Getting Started](gettingstarted)
+* [Getting Started](getting-started)
 * [Examples](Examples)
 
 # Contents

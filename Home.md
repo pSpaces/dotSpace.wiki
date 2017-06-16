@@ -29,5 +29,5 @@ of elements does not matter.
 **The above is an exempt from** _"Lafuente, A. L., (January 2, 2017), Teaching material for 02148 “Introduction to Coordination in Distributed Applications”, Technical University of Denmark"_
 
 ### How to get started
-Please follow the guide [Howto](Howto) seen in the overview to the right to setup the environment.
+Please follow the guide [Getting started](getting-started), seen in the overview to the right, to setup the environment.
 
