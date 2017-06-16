@@ -19,6 +19,13 @@ public sealed class Tuple : ITuple, IFields
 
 <br/>
 
+## Methods
+|Name&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|Description|
+|:---|:---|
+|ToString()|Returns a textual representation of the underlying tuple values;|
+
+<br/>
+
 ## See Also
 [ITuple](ITuple-Interface), [IFields](IFields-Interface)
 <br/>

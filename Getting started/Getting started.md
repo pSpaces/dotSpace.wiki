@@ -52,7 +52,7 @@ To test that you have completed the above steps correctly, replace the existing 
             FifoSpace dtu = new FifoSpace();
             dtu.Put("Hello world!");
             ITuple tuple = dtu.Get(typeof(string));
-            Console.WriteLine(string.Format("{0}", tuple[0]));
+            Console.WriteLine(tuple);
             Console.Read();
         }
     }
@@ -68,7 +68,7 @@ using System;
 
 ```
 
-Compile and run the program. You should hopefully see the following message in the console window: "Hello world!". 
+Compile and run the program. You should hopefully see the following message in the console window: "<Hello world!>". 
 If not, contact a TA or the teacher.
 
 **You are now ready to work with dotSpace!**
