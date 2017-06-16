@@ -4,7 +4,7 @@ Both can be obtained from the following link: <a href="https://github.com/pSpace
 However, you must download the source in order to work with the examples.
 
 ## Using dotSpaces with Windows, Linux and Mac
-You are free to chose from either Vistual Studio or MonoDevelop. Both are free and run on all platforms.
+You are free to chose from either Vistual Studio or MonoDevelop. Both are free for students, and run on all platforms.
 However, if you are running on Linux or Max then you have to rely on *mono*, whereas Windows natively runs .NET and can optionally run Mono.
 You are even able to develop crossplatform, as both Visual Studio and MonoDevelop integrate seamlessly. I.E. developing a project on Windows using Visual Studio is fully executable on a Mac using MonoDevelop and Mono.
 
