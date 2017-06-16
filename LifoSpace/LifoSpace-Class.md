@@ -31,6 +31,42 @@ public sealed class LifoSpace : SpaceBase, ISpace
 
 <br/>
 
+## Examples
+```cs
+    static void Main(string[] args)
+    {
+        ISpace lifoOrdered = new LifoSpace();
+        Console.WriteLine("Putting and getting tuple's using LIFO ordering:");
+
+        for(int cnt=0; cnt<10; cnt++)
+        {
+            lifoOrdered.Put(cnt);
+        }
+
+        for (int cnt = 0; cnt < 10; cnt++)
+        {
+            ITuple tuple = lifoOrdered.Get(typeof(int));
+            Console.WriteLine(tuple);
+        }
+        Console.Read();
+    }
+    /*
+    The following is printed to the console:
+    Putting and getting tuple's using LIFO ordering:
+    <9>
+    <8>
+    <7>
+    <6>
+    <5>
+    <4>
+    <3>
+    <2>
+    <1>
+    <0>
+    */
+```
+<br/>
+
 ## See Also
 [SpaceBase](SpaceBase-Class), [ISpace](ISpace-Interface), [IPattern](IPattern-Interface), [ITuple](ITuple-Interface)
 <br/>

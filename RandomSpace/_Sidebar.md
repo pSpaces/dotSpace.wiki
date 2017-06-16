@@ -1,3 +1,3 @@
 # Overview
 
-[RandomSpace Methods](#methods)<br/>
+[RandomSpace Methods](#methods)<br/>[RandomSpace Examples](#examples)<br/>

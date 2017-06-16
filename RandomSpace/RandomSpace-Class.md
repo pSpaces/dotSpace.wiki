@@ -31,6 +31,44 @@ public sealed class RandomSpace : SpaceBase, ISpace
 
 <br/>
 
+## Examples
+```cs
+
+    static void Main(string[] args)
+    {
+        ISpace randomOrdered = new RandomSpace();
+        Console.WriteLine("Putting and getting tuple's using Random ordering:");
+
+        for(int cnt=0; cnt<10; cnt++)
+        {
+            randomOrdered.Put(cnt);
+        }
+
+        for (int cnt = 0; cnt < 10; cnt++)
+        {
+            ITuple tuple = randomOrdered.Get(typeof(int));
+            Console.WriteLine(tuple);
+        }
+        Console.Read();
+    }
+
+    /*
+    The following is printed to the console:
+    Putting and getting tuple's using Random ordering:
+    <0>
+    <9>
+    <7>
+    <8>
+    <4>
+    <3>
+    <1>
+    <2>
+    <6>
+    <5>
+    */
+```
+<br/>
+
 ## See Also
 [SpaceBase](SpaceBase-Class), [ISpace](ISpace-Interface), [IPattern](IPattern-Interface), [ITuple](ITuple-Interface)
 <br/>
