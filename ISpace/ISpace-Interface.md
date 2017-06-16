@@ -19,12 +19,12 @@ public abstract interface ISpace
 |GetP(Object[])|Retrieves and removes the first tuple from the space, matching the specified pattern. The operation is non-blocking. The operation will return null if no elements match.|
 |GetAll([IPattern](IPattern-Interface))|Retrieves and removes all tuples from the space matching the specified pattern. The operation is non-blocking. The operation will return an empty set if no elements match.|
 |GetAll(Object[])|Retrieves and removes all tuples from the space matching the specified pattern. The operation is non-blocking. The operation will return an empty set if no elements match.|
-|Query([IPattern](IPattern-Interface))|Retrieves the first tuple from the space, matching the specified pattern. The operation will block if no elements match.|
-|Query(Object[])|Retrieves the first tuple from the space, matching the specified pattern. The operation will block if no elements match.|
-|QueryP([IPattern](IPattern-Interface))|Retrieves the first tuple from the space, matching the specified pattern. The operation is non-blocking. The operation will return null if no elements match.|
-|QueryP(Object[])|Retrieves the first tuple from the space, matching the specified pattern.The operation is non-blocking.The operation will return null if no elements match.|
-|QueryAll([IPattern](IPattern-Interface))|Retrieves all tuples from the space matching the specified pattern. The operation is non-blocking. The operation will return an empty set if no elements match.|
-|QueryAll(Object[])|Retrieves all tuples from the space matching the specified pattern. The operation is non-blocking. The operation will return an empty set if no elements match.|
+|Query([IPattern](IPattern-Interface))|Retrieves a clone of the first tuple from the space matching the specified pattern. The operation will block if no elements match.|
+|Query(Object[])|Retrieves a clone of the first tuple from the space matching the specified pattern. The operation will block if no elements match.|
+|QueryP([IPattern](IPattern-Interface))|Retrieves a clone of the first tuple from the space matching the specified pattern. The operation is non-blocking. The operation will return null if no elements match.|
+|QueryP(Object[])|Retrieves a clone of the first tuple from the space matching the specified pattern.The operation is non-blocking.The operation will return null if no elements match.|
+|QueryAll([IPattern](IPattern-Interface))|Retrieves clones of all tuples from the space matching the specified pattern. The operation is non-blocking. The operation will return an empty set if no elements match.|
+|QueryAll(Object[])|Retrieves clones of all tuples from the space matching the specified pattern. The operation is non-blocking. The operation will return an empty set if no elements match.|
 |Put([ITuple](ITuple-Interface))|Inserts the tuple passed as argument into the space.|
 |Put(Object[])|Inserts the tuple passed as argument into the space.|
 
