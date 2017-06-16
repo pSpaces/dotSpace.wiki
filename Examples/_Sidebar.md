@@ -7,8 +7,10 @@
 * [Example1 - Hello world](#example1---hello-world)
 
 # Overview
+* [Tuple Class](Tuple-Class)
+* [Pattern Class](Pattern-Class)
 * [FifoSpace Class](FifoSpace-Class)
-* [LifoSpace Class](FifoSpace-Class)
+* [LifoSpace Class](LifoSpace-Class)
 * [RandomSpace Class](RandomSpace-Class)
 * [AgentBase Class](AgentBase-Class)
 * [RemoteSpace Class](RemoteSpace-Class)
