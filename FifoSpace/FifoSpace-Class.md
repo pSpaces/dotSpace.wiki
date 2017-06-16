@@ -32,9 +32,11 @@ public sealed class FifoSpace : SpaceBase, ISpace
 <br/>
 
 ## Remarks
-The Space class is a threadsafe data structure. It implements the [ISpace](ISpace-Interface) interface. 
-<br/><br/>You can add tuples to a Space by using the **Put** methods. Conversely, tuples can be fetched through **Query**,**QueryP**, **QueryAll**, **Get**, **GetP** and **GetAll**.  
-<br/><br/>Please note that all variants of the **Get** operations not only fetches the tuple(s), but also removes them from the space.
+The FifoSpace class is a threadsafe data structure. It implements the [ISpace](ISpace-Interface) interface. 
+<br/>You can add tuples to a Space by using the **Put** methods. Conversely, tuples can be fetched through **Query**, **QueryP**, **QueryAll**, **Get**, **GetP** and **GetAll**.  
+<br/>Please note that:
+* All variants of the **Get** operations not only fetches the tuple(s), but also removes them from the space.
+* All variants of the **Query** operations returns a clone of the tuple stored in the Space, and not a referenced tuple.
 
 **Performance Considerations**<br/>
 The FifoSpace class utilizes an internal hashmap for partitioning. Upon insertion of a [Tuple](Tuple-Class), the hashvalue of the tuple is computed by the tuple signature. The tuple is then placed in a partition matching the hashvalue. This means that for each unique tuple signature, a partition is created. Subsequently, the searching time is reduced to the partition size. 
@@ -46,8 +48,8 @@ Tuples are retrieved by FIFO ordering with respect to the underlying partitions.
 <br/>
 
 ## Examples
+The following example shows how the ordering effect transactions when using a FIFO based space.
 ```cs
-
     static void Main(string[] args)
     {
         ISpace fifoOrdered = new FifoSpace();

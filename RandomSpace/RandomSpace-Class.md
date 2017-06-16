@@ -31,9 +31,25 @@ public sealed class RandomSpace : SpaceBase, ISpace
 
 <br/>
 
-## Examples
-```cs
+## Remarks
+The RandomSpace class is a threadsafe data structure. It implements the [ISpace](ISpace-Interface) interface. 
+<br/>You can add tuples to a Space by using the **Put** methods. Conversely, tuples can be fetched through **Query**, **QueryP**, **QueryAll**, **Get**, **GetP** and **GetAll**.  
+<br/>Please note that:
+* All variants of the **Get** operations not only fetches the tuple(s), but also removes them from the space.
+* All variants of the **Query** operations returns a clone of the tuple stored in the Space, and not a referenced tuple.
 
+**Performance Considerations**<br/>
+The RandomSpace class utilizes an internal hashmap for partitioning. Upon insertion of a [Tuple](Tuple-Class), the hashvalue of the tuple is computed by the tuple signature. The tuple is then placed in a partition matching the hashvalue. This means that for each unique tuple signature, a partition is created. Subsequently, the searching time is reduced to the partition size. 
+When fetching tuples, the underlying parition in the tuple space is searched linearly. The worstcase runtime is thus O(n) where *n* is number of elements in the partition.
+<br/><br/>
+The RandomSpace class utilizes a Readers-Writer-locking mechanism. This means that the multiple concurrent **Query** operations is possible. Furthermore, because the underlying set is partitioned, multiple **Get** and **Put** are possible, as long they are performed on seperate partitions.
+<br/><br/>
+Tuples are retrieved by Random order with respect to the underlying partitions.
+<br/>
+
+## Examples
+The following example shows how the ordering effect transactions when using a Random based space.
+```cs
     static void Main(string[] args)
     {
         ISpace randomOrdered = new RandomSpace();
