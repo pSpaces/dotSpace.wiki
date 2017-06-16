@@ -18,6 +18,13 @@ public abstract interface ITuple : IFields
 
 <br/>
 
+## Methods
+|Name&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|Description|
+|:---|:---|
+|Clone()|Returns a deep copy of the instance.|
+
+<br/>
+
 ## Remarks
 ITuple is the base interface of all tuples. 
 <br/>
