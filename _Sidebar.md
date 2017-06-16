@@ -4,10 +4,10 @@
 * [Examples](Examples)
 
 ## Overview
-* [FifoSpace Class](FifoSpace-Class)
-* [LifoSpace Class](FifoSpace-Class)
 * [Tuple Class](Tuple-Class)
 * [Pattern Class](Pattern-Class)
+* [FifoSpace Class](FifoSpace-Class)
+* [LifoSpace Class](FifoSpace-Class)
 * [RandomSpace Class](RandomSpace-Class)
 * [AgentBase Class](AgentBase-Class)
 * [RemoteSpace Class](RemoteSpace-Class)
