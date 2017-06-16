@@ -27,7 +27,7 @@ The following example demonstrates the usage of IPattern for fetching data from 
 ```cs
     static void Main(string[] args)
     {
-        Space fridge = new Space();
+        FifoSpace fridge = new FifoSpace();
         fridge.Put("Milk", 3);
         IPattern pattern = new Pattern("Milk", typeof(int));
         ITuple result = fridge.Query(pattern);

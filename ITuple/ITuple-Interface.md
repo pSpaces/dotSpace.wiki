@@ -30,12 +30,11 @@ ITuple is the base interface of all tuples.
 <br/>
 
 ## Examples
-The following example demonstrates the usage of ITuple when fetching data from a tuple space.
+The following example demonstrates the usage of ITuple, when fetching data from a tuple space.
 ```cs
     static void Main(string[] args)
     {
-        Space ts = new Space();
-
+        FifoSpace ts = new FifoSpace();
         ts.Put("Hello world!");
         ITuple result = ts.Query(typeof(string));
         ts.Put(result);
