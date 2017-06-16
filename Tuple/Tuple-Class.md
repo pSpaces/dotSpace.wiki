@@ -22,7 +22,7 @@ public sealed class Tuple : ITuple, IFields
 ## Methods
 |Name&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|Description|
 |:---|:---|
-|ToString()|Returns a textual representation of the underlying tuple values;|
+|ToString()|Returns a textual representation of the underlying tuple values.|
 
 <br/>
 
