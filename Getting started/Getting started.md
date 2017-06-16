@@ -42,7 +42,7 @@ The following section will illustrate how to get started with dotSpaces using Vi
 9) Browse to where you have unzipped the binaries and select the *dotSpace.dll*.
 
 ## Testing the setup
-To test that you have completed the above steps correctly, replace the existing *class* Program with the one below.
+To test that you have completed the above steps correctly, replace the existing class *Program* with the one below:
 
 ```cs
     class Program
@@ -58,7 +58,7 @@ To test that you have completed the above steps correctly, replace the existing 
     }
 ```
 
-**We also need to specify the namespaces that we access. This is done at the top of the source file.**
+We also need to specify the namespaces that we access. This is done at the top of the source file.
 
 ```cs
 using dotSpace.Interfaces;
