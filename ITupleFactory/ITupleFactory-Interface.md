@@ -26,7 +26,7 @@ The following example demonstrates one example of using custom tuples in conjunc
 By using a tuple factory, one can create more advanced tuple entities allowing a more clean code.
 ```cs
 
-    // Type definitions used by the program
+    // Tuple type identifiers used by the VehicleFactory
     public static class VehicleTypes
     {
         public const int Car = 0;
