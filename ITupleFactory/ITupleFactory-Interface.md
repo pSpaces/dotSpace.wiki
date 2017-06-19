@@ -96,7 +96,11 @@ By using a tuple factory, one can create more advanced tuple entities allowing a
 
     static void Main(string[] args)
     {
+        // Create a new FIFO space, and pass the custom TupleFactory. 
+        // Had the custom factory been omitted, the default factory would have been used in stead.
+        // The default factory does not allow custom tuples.
         FifoSpace space = new FifoSpace(new VehicleFactory());
+
         // Create a new car and a cew airplane
         space.Put(VehicleTypes.Car, "Toyota", 175, "Diesel");
         space.Put(VehicleTypes.Airplane, "Airbus", 925, "HighOctane", 92, 81, 4);
