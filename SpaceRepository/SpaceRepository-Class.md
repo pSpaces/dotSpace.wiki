@@ -35,14 +35,52 @@ public sealed class SpaceRepository : RepositoryBase, IRepository
 <br/>
 
 ## Remarks
-The Space class is a threadsafe data structure. It implements the [ISpace](ISpace-Interface) interface. 
-<br/><br/>You can add tuples to a Space by using the **Put** methods. Conversely, tuples can be fetched through **Query**,**QueryP**, **QueryAll**, **Get**, **GetP** and **GetAll**.  
-<br/><br/>Please note that all variants of the **Get** operations not only fetches the tuple(s), but also removes them from the space.
+The SpaceRepository class is a container and host of multiple spaces in that it allows networked access to all space instances. Furthermore the SpaceRepository supports multiple access points, called [Gate](GateBase-Class)'s, allowing different protocols and connection schemes to provide networked access. A gate is configured through a connectionstring.
+The connection string is defined through multiple optional and mandatory properties:
+
+    <protocol>://<host>:<port>?<connectionmode>
+
+where 
+* **protocol** is optional, and is defaulted to TCP. Currently only TCP is supported.
+* **host** is mandatory, and is defined through either a dns name or a IPv4 address.
+* **port** is optional, and is defaulted to 31415.
+* **connectionmode** is optional, and defaulted to KEEP. Currently the following modes are supported:
+    * **KEEP** is a persistent connection is kept alive throughout the entire lifetime.
+    * **CONN** is a short lived connection. A new connection is created for every request/response.
+
+Finally, the SpaceRepository supports the same operation as a typical space, with the exception that one has to specify the target space as the first parameter of any given [ISpace](ISpace-Interface) operation.
 <br/>
 
 ## Examples
+The following example shows how to instantiate a SpaceRepository using TCP and CONN connectionscheme.
+The code contains two programs.
 ```cs
-   
+    class ServerProgram
+    {
+        static void Main(string[] args)
+        {
+            SpaceRepository repository = new SpaceRepository();
+            repository.AddGate("tcp://127.0.0.1:123?CONN");
+            repository.AddSpace("dtu", new FifoSpace());
+            repository.Put("dtu", "Hello world!");
+            Console.Read();
+        }
+    }
+    // ... 
+    class ClientProgram
+    {
+        static void Main(string[] args)
+        {
+            ISpace remotespace = new RemoteSpace("tcp://127.0.0.1:123/dtu?CONN");
+            ITuple tuple = repository.Get("dtu", typeof(string));
+            Console.WriteLine(string.Format("{0}", tuple[0]));
+            Console.Read();
+        }
+    }   
+    /*
+    The following is printed to the console:
+    Hello world!
+    */     
 ```
 <br/>
 
