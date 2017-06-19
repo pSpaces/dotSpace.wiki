@@ -97,11 +97,15 @@ By using a tuple factory, one can create more advanced tuple entities allowing a
     static void Main(string[] args)
     {
         FifoSpace space = new FifoSpace(new VehicleFactory());
+        // Create a new car and a cew airplane
         space.Put(VehicleTypes.Car, "Toyota", 175, "Diesel");
         space.Put(VehicleTypes.Airplane, "Airbus", 925, "HighOctane", 92, 81, 4);
 
+        // Retrieve the tuple we just created
         Car car = (Car)space.Get(VehicleTypes.Car, typeof(string), typeof(int), typeof(string));
         Airplane airplane = (Airplane)space.Get(VehicleTypes.Airplane, typeof(string), typeof(int), typeof(string), typeof(int), typeof(int), typeof(int));
+        
+        // Print their underlying values to the console using their properties.
         Console.WriteLine("CAR: {0} {1} {2}", car.Brand, car.FuelType, car.TopSpeed);
         Console.WriteLine("AIRPLANE: {0} {1} {2} {3} {4} {5}", airplane.Brand, airplane.FuelType, airplane.TopSpeed, airplane.NrEngines, airplane.Wingspan, airplane.Length);
         Console.Read();
