@@ -32,6 +32,76 @@ public abstract class AgentBase : ISpace
 
 <br/>
 
+## Remarks
+The AgentBase is a first class citizen with respect to dotSpace. This means that any entity derrived from AgentBase is able to access the space operations natively.
+<br/>
+
+## Examples
+The following example shows how to use a simple Agent combined with a FifoSpace.
+As the example shows, the AgentBase is inherited and the abstract methods are implemented.
+The Worker is able to take the role of both a producer and consumer.
+```cs
+    public class Worker : AgentBase
+    {
+        private bool produce;
+        private int nrItems;
+
+        public Worker(string name, bool produce, int nrItems, ISpace ts) : base(name, ts)
+        {
+            this.produce = produce;
+            this.nrItems = nrItems;
+        }
+
+        protected override void DoWork()
+        {
+            try
+            {
+                while (this.nrItems > 0)
+                {
+                    if (this.produce)
+                    {
+                        // Wait until we can start
+                        this.Get(true);
+                        this.Put("Im am producing...");
+                    }
+                    else
+                    {
+                        // Start the producer
+                        this.Put(true);
+                        ITuple tuple = this.Get(typeof(string));
+                        Console.WriteLine(tuple[0]);
+                    }
+                    this.nrItems--;
+                }
+            }
+            catch (Exception e)
+            {
+                throw e;
+            }
+        }
+    }
+
+    static void Main(string[] args)
+    {
+        FifoSpace space = new FifoSpace();
+        Worker producer = new Worker("producer", true, 5, space);
+        Worker consumer = new Worker("consumer", false, 5, space);
+        producer.Start();
+        consumer.Start();
+        Console.Read();
+    }
+
+    /*
+    The following is printed to the console:
+    Im am producing...
+    Im am producing...
+    Im am producing...
+    Im am producing...
+    Im am producing...
+    */
+```
+<br/>
+
 ## See Also
 [ISpace](ISpace-Interface), [IPattern](IPattern-Interface), [ITuple](ITuple-Interface)
 <br/>
