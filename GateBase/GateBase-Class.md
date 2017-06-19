@@ -10,6 +10,13 @@ public abstract class GateBase : IGate
 ```
 <br/>
 
+## Constructors
+|Name&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|Description|
+|:---|:---|
+|GateBase([IEncoder](IEncoder-Interface),[ConnectionString](ConnectionString-Class))|Initializes a new instances of the GateBase class.|
+
+<br/>
+
 ## Methods
 |Name&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|Description|
 |:---|:---|
@@ -20,7 +27,7 @@ public abstract class GateBase : IGate
 <br/>
 
 ## See Also
-[IGate](IGate-Interface), [IConnectionMode](IConnectionMode-Interface), [ConnectionMode](ConnectionMode-Enum), [IProtocol](IProtocol-Interface)
+[IGate](IGate-Interface), [IEncoder](IEncoder-Interface), [ConnectionString](ConnectionString-Class), [IConnectionMode](IConnectionMode-Interface), [ConnectionMode](ConnectionMode-Enum), [IProtocol](IProtocol-Interface)
 <br/>
 
 

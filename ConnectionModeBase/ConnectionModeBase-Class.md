@@ -10,6 +10,13 @@ public abstract class ConnectionModeBase : IConnectionMode
 ```
 <br/>
 
+## Constructors
+|Name&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|Description|
+|:---|:---|
+|ConnectionModeBase([IProtocol](IProtocol-Interface),[IEncoder](IEncoder-Interface))|Initializes a new instance of the ConnectionModeBase class.|
+
+<br/>
+
 ## Methods
 |Name&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|Description|
 |:---|:---|
@@ -21,7 +28,7 @@ public abstract class ConnectionModeBase : IConnectionMode
 <br/>
 
 ## See Also
-[IConnectionMode](IConnectionMode-Interface), [IOperationMap](IOperationMap-Interface), [IMessage](IMessage-Interface)
+[IConnectionMode](IConnectionMode-Interface), [IProtocol](IProtocol-Interface), [IEncoder](IEncoder-Interface), [IOperationMap](IOperationMap-Interface), [IMessage](IMessage-Interface)
 <br/>
 
 

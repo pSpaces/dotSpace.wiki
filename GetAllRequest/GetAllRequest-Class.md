@@ -22,6 +22,14 @@ public sealed class GetAllRequest : BasicRequest, IMessage, IReadRequest
 
 <br/>
 
+## Constructors
+|Name&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|Description|
+|:---|:---|
+|GetAllRequest()|Initializes a new instances of the GetAllRequest class.|
+|GetAllRequest(String,String,String,Object[])|Initializes a new instances of the GetAllRequest class.|
+
+<br/>
+
 ## See Also
 [MessageBase](MessageBase-Class), [BasicRequest](BasicRequest-Class), [IMessage](IMessage-Interface), [IReadRequest](IReadRequest-Interface)
 <br/>

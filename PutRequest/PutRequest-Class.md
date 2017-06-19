@@ -22,6 +22,14 @@ public sealed class PutRequest : BasicRequest, IMessage, IWriteRequest
 
 <br/>
 
+## Constructors
+|Name&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|Description|
+|:---|:---|
+|PutRequest()|Initializes a new instances of the PutRequest class.|
+|PutRequest(String,String,String,Object[])|Initializes a new instances of the PutRequest class.|
+
+<br/>
+
 ## See Also
 [MessageBase](MessageBase-Class), [BasicRequest](BasicRequest-Class), [IMessage](IMessage-Interface), [IWriteRequest](IWriteRequest-Interface)
 <br/>

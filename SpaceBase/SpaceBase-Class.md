@@ -10,6 +10,13 @@ public abstract class SpaceBase : ISpace
 ```
 <br/>
 
+## Constructors
+|Name&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|Description|
+|:---|:---|
+|SpaceBase([ITupleFactory](ITupleFactory-Interface))|Initializes a new instance of the SpaceBase class.|
+
+<br/>
+
 ## Methods
 |Name&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|Description|
 |:---|:---|
@@ -32,7 +39,7 @@ public abstract class SpaceBase : ISpace
 <br/>
 
 ## See Also
-[ISpace](ISpace-Interface), [IPattern](IPattern-Interface), [ITuple](ITuple-Interface)
+[ISpace](ISpace-Interface), [ITupleFactory](ITupleFactory-Interface), [IPattern](IPattern-Interface), [ITuple](ITuple-Interface)
 <br/>
 
 

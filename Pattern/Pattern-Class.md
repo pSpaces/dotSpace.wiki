@@ -19,6 +19,13 @@ public sealed class Pattern : IPattern, IFields
 
 <br/>
 
+## Constructors
+|Name&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|Description|
+|:---|:---|
+|Pattern(Object[])|Initializes a new instance of the Pattern class.|
+
+<br/>
+
 ## Remarks
 Pattern is the concretization of IPattern. While dotSpace allow one to directly specify the pattern, one also have the option of instantiating a Pattern object.
 This is usefull if the pattern is used at multiple occasions, as it provides better clarity for the read of the code.

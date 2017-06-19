@@ -10,6 +10,13 @@ internal sealed class OperationMap : IOperationMap
 ```
 <br/>
 
+## Constructors
+|Name&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|Description|
+|:---|:---|
+|OperationMap([IRepository](IRepository-Interface))|Initializes a new instances of the OperationMap class.|
+
+<br/>
+
 ## Methods
 |Name&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|Description|
 |:---|:---|
@@ -18,7 +25,7 @@ internal sealed class OperationMap : IOperationMap
 <br/>
 
 ## See Also
-[IOperationMap](IOperationMap-Interface), [IMessage](IMessage-Interface)
+[IOperationMap](IOperationMap-Interface), [IRepository](IRepository-Interface), [IMessage](IMessage-Interface)
 <br/>
 
 

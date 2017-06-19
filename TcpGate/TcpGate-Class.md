@@ -10,6 +10,13 @@ internal sealed class TcpGate : GateBase, IGate
 ```
 <br/>
 
+## Constructors
+|Name&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|Description|
+|:---|:---|
+|TcpGate([IEncoder](IEncoder-Interface),[ConnectionString](ConnectionString-Class))|Initializes a new instances of the TcpGate class.|
+
+<br/>
+
 ## Methods
 |Name&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|Description|
 |:---|:---|
@@ -20,7 +27,7 @@ internal sealed class TcpGate : GateBase, IGate
 <br/>
 
 ## See Also
-[GateBase](GateBase-Class), [IGate](IGate-Interface), [IConnectionMode](IConnectionMode-Interface), [ConnectionMode](ConnectionMode-Enum), [IProtocol](IProtocol-Interface)
+[GateBase](GateBase-Class), [IGate](IGate-Interface), [IEncoder](IEncoder-Interface), [ConnectionString](ConnectionString-Class), [IConnectionMode](IConnectionMode-Interface), [ConnectionMode](ConnectionMode-Enum), [IProtocol](IProtocol-Interface)
 <br/>
 
 

@@ -1,3 +1,3 @@
 # Overview
 
-[OperationMap Methods](#methods)<br/>
+[OperationMap Constructors](#constructors)<br/>[OperationMap Methods](#methods)<br/>

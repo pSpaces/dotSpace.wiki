@@ -1,3 +1,3 @@
 # Overview
 
-[ConnectionString Properties](#properties)<br/>
+[ConnectionString Properties](#properties)<br/>[ConnectionString Constructors](#constructors)<br/>
