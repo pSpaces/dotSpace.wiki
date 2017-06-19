@@ -23,7 +23,6 @@ public sealed class Tuple : ITuple, IFields
 |Name&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|Description|
 |:---|:---|
 |ToString()|Returns a textual representation of the underlying tuple values.|
-|Clone()|Returns a deep copy of the Tuple.|
 
 <br/>
 
