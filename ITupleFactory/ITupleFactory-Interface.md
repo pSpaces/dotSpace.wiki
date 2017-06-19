@@ -35,6 +35,7 @@ By using a tuple factory, one can create more advanced tuple entities allowing a
         public const int Bicycle = 3;
         public const int MotorCycle = 4;
     }
+    
     // Factory for instantiation of different vehicles.
     public class VehicleFactory : ITupleFactory
     {
@@ -48,7 +49,8 @@ By using a tuple factory, one can create more advanced tuple entities allowing a
             }
         }
     }
-    // Car tuple
+
+    // Car tuple implementing the ITuple interface
     public class Car : ITuple
     {
         public Car(params object[] fields)
@@ -65,11 +67,14 @@ By using a tuple factory, one can create more advanced tuple entities allowing a
         public object[] Fields { get; set; }
         public int Size { get { return this.Fields.Length; } }
 
+        // Define properties to read access of the underlying values.
+        // The properties could allow writing also by using the 'set' accessor.
         public string Brand { get { return (string)this[1]; } }
         public int TopSpeed { get { return (int)this[2]; } }
         public string FuelType { get { return (string)this[3]; } }
     }
-    // Airplane tuple
+
+    // Airplane tuple implementing the ITuple interface
     public class Airplane : ITuple
     {
         public Airplane(params object[] fields)
@@ -86,6 +91,8 @@ By using a tuple factory, one can create more advanced tuple entities allowing a
         public object[] Fields { get; set; }
         public int Size { get { return this.Fields.Length; } }
 
+        // Define properties to read access of the underlying values.
+        // The properties could allow writing also by using the 'set' accessor.
         public string Brand { get { return (string)this[1]; } }
         public int TopSpeed { get { return (int)this[2]; } }
         public string FuelType { get { return (string)this[3]; } }
