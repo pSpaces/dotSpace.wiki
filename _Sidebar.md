@@ -15,5 +15,6 @@
 * [ISpace Interface](ISpace-Interface)
 * [ITuple Interface](ITuple-Interface)
 * [IPattern Interface](IPattern-Interface)
+* [ITupleFactory Interface](ITupleFactory-Interface)
 
 

@@ -13,7 +13,7 @@ public abstract class SpaceBase : ISpace
 ## Constructors
 |Name&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|Description|
 |:---|:---|
-|SpaceBase([ITupleFactory](ITupleFactory-Interface))|Initializes a new instance of the SpaceBase class.|
+|SpaceBase([ITupleFactory](ITupleFactory-Interface))|Initializes a new instance of the SpaceBase class. All tuples will be created using the provided tuple factory.|
 
 <br/>
 

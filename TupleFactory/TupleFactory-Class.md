@@ -1,4 +1,4 @@
-Concrete implementation of a tuple factory using dotSpace's tuple class.            Provides the primitives required to define a tuple.<br/>
+Concrete implementation of a tuple factory using dotSpace's tuple class.            Provides the primitives required to instantiate a tuple.<br/>
 
 ## Inheritance Hierarchy
 Object

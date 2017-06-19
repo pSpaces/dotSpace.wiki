@@ -1,4 +1,4 @@
-Defines the operations neccessary to create custom tuples used in the implemented spaces.<br/>
+Defines the operations neccessary to create custom tuples used by the concrete spaces.<br/>
 
 ## Inheritance Hierarchy
 Object

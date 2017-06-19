@@ -13,7 +13,7 @@ public sealed class RandomSpace : SpaceBase, ISpace
 ## Constructors
 |Name&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|Description|
 |:---|:---|
-|RandomSpace([ITupleFactory](ITupleFactory-Interface))|Initializes a new instance of the FifoSpace class.|
+|RandomSpace([ITupleFactory](ITupleFactory-Interface))|Initializes a new instance of the FifoSpace class. All tuples will be created using the provided tuple factory;            if none is provided the default TupleFactory will be used.|
 
 <br/>
 
