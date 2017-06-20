@@ -129,7 +129,8 @@ The program implements one producer agent in [Producer.cs](https://github.com/pS
 
 <br/>Running the program:
 ```bash
-Example8.exe
+Example8.exe producer
+Example8.exe consumer
 ```
 will give the following output:
 
