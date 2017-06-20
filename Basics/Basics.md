@@ -15,6 +15,7 @@ Each of the above tuple space implementations function function in the same way,
 ```cs
     FifoSpace space = new FifoSpace();
 ```
+All concrete implementations of tuple spaces support *Put*, *Get*, *GetP*, *GetAll*, *Query*, *QueryP* and *QueryAll*.
 
 <br/> 
 
