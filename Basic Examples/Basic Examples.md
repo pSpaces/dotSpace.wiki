@@ -1,4 +1,4 @@
-This section will elaborate on the provided examples.
+This section will contain the basic examples, covering usage of the tuple space as a local datastructure and agents as lightweight processes that access the shared resource.
 
 ### Getting started
 To try the examples you can either download the complete source and recompile them, or download the compiled versions from the following link: <a href="https://github.com/pSpaces/dotSpace/releases">Latest-release</a>.
@@ -6,10 +6,7 @@ However, please note that the compiled versions might not run using mono.
 
 <br/>
 
-## Basic examples
-This section will contain the basic examples, covering usage of the tuple space as a local datastructure and agents as lightweight processes that access the shared resource.
-
-### Example1 - Hello
+## Example1 - Hello
 This example show how to setup a simple application using an agent.
 
 #### Syntax
@@ -29,7 +26,7 @@ Turing, you are attending course 02148
 
 <br/>
 
-### Example2 - Dining Philosophers
+## Example2 - Dining Philosophers
 This example show how to implement a solution to the [Dining philosophers problem](https://en.wikipedia.org/wiki/Dining_philosophers_problem).
 
 #### Syntax
@@ -78,7 +75,7 @@ Done eating: 4
 
 <br/>
 
-### Example3 - Ping Pong
+## Example3 - Ping Pong
 This example shows how to pass a tuple back and forth between two agents. In this case the tuple holds the string value "ping" or "pong" and the number of times the tuple has been exchanged.
 
 #### Syntax
@@ -111,7 +108,7 @@ will give the following output:
 ...
 ```
 
-### Example4 - Producer Consumer
+## Example4 - Producer Consumer
 This example show how to implement a solution to the [Producer-Consumer problem](https://en.wikipedia.org/wiki/Producer%E2%80%93consumer_problem).
 The program implements one producer agent, and three types of consumer agents: Food, Drug and Any.
 

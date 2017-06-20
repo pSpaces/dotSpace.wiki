@@ -1,4 +1,4 @@
-## Contents
+## Main
 * [Getting Started](getting-started)
 * [Basics](basics)
 * [Basic Examples](basic-examples)
