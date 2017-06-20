@@ -1,8 +1,8 @@
 ## Contents
 * [Getting Started](getting-started)
 * [Basics](basics)
-* [Basic Examples](basicexamples)
-* [Networked Examples](networkedexamples)
+* [Basic Examples](basic-examples)
+* [Networked Examples](networked-examples)
 
 ## Overview
 * [Tuple Class](Tuple-Class)

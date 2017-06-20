@@ -1,8 +1,8 @@
 # Main 
 * [Home](home)
 * [Getting Started](getting-started)
-* [Basic Examples](basicexamples)
-* [Networked Examples](networkedexamples)
+* [Basic Examples](basic-examples)
+* [Networked Examples](networked-examples)
 
 # Contents
 * [Space](#space)

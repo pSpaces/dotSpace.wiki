@@ -2,7 +2,7 @@
 * [Home](home)
 * [Getting Started](getting-started)
 * [Basics](basics)
-* [Networked Examples](networkedexamples)
+* [Networked Examples](networked-examples)
 
 # Basic Examples
 * [Example1 - Hello!](#example1---hello)
