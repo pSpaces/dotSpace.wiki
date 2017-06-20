@@ -127,7 +127,7 @@ The program implements one producer agent in [Producer.cs](https://github.com/pS
 
 <br/>where \<param> is either 'producer' or 'consumer'
 
-<br/>Running the program:
+<br/>Running the programs in each console:
 ```bash
 Example8.exe producer
 Example8.exe consumer
