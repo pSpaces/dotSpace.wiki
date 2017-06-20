@@ -1,10 +1,10 @@
-## Main
+# Main
 * [Getting Started](getting-started)
 * [Basics](basics)
 * [Basic Examples](basic-examples)
 * [Networked Examples](networked-examples)
 
-## Overview
+# Overview
 * [Tuple Class](Tuple-Class)
 * [Pattern Class](Pattern-Class)
 * [FifoSpace Class](FifoSpace-Class)
