@@ -1,4 +1,4 @@
-This tutorial will elaborate on the provided examples.
+This section will elaborate on the provided examples.
 
 ### Getting started
 To try the examples you can either download the complete source and recompile them, or download the compiled versions from the following link: <a href="https://github.com/pSpaces/dotSpace/releases">Latest-release</a>.
@@ -6,16 +6,19 @@ However, please note that the compiled versions might not run using mono.
 
 <br/>
 
+## Basic examples
+This section will contain the basic examples, covering usage of the tuple space as a local datastructure and agents as lightweight processes that access the shared resource.
+
 ### Example1 - Hello
 This example show how to setup a simple application using an agent.
 
 #### Syntax
-* Using .NET type the following in the command line: *Example1.exe <name>*, where <name> is any name.
-* Using Mono type the following in the command line: *mono Example1.exe <name>*, where <name> is any name.
+* Using .NET type the following in the command line: *Example1.exe <name>*, where \<name> is a single parameter.
+* Using Mono type the following in the command line: *mono Example1.exe <name>*, where \<name> is a single parameter.
 
 <br/>Running the program with the following parameters:
 ```bash
-Example1.exe Turing
+Example2.exe Turing
 ```
 will give the following output:
 
@@ -106,4 +109,29 @@ will give the following output:
 <pong,15>
 <ping,16>
 ...
+```
+
+### Example4 - Producer Consumer
+This example show how to implement a solution to the [Producer-Consumer problem](https://en.wikipedia.org/wiki/Producer%E2%80%93consumer_problem).
+The program implements one producer agent, and three types of consumer agents: Food, Drug and Any.
+
+#### Syntax
+* Using .NET type the following in the command line: *Example4.exe*.
+* Using Mono type the following in the command line: *mono Example4.exe*.
+
+<br/>Running the program:
+```bash
+Example4.exe
+```
+will give the following output:
+
+```bash
+Alice adding items to the grocery list...
+Alice adding milk(1)
+Alice adding soap(2)
+Alice adding butter(3)
+Dave shopping 2 units of soap...
+GOING SHOPPING:
+Bob shopping 1 units of milk...
+Bob shopping 3 units of butter...
 ```
