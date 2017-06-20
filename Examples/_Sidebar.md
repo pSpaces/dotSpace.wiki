@@ -4,7 +4,8 @@
 * [Basics](Basics)
 
 # Contents
-* [Example1 - Hello world](#example1---hello-world)
+* [Example1 - Hello world](#example1---hello)
+* [Example2 - Hello world](#example1---dining-philosophers)
 
 # Overview
 * [Tuple Class](Tuple-Class)
