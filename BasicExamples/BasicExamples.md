@@ -18,7 +18,7 @@ This example show how to setup a simple application using an agent.
 
 <br/>Running the program with the following parameters:
 ```bash
-Example2.exe Turing
+Example1.exe Turing
 ```
 will give the following output:
 
@@ -38,7 +38,7 @@ This example show how to implement a solution to the [Dining philosophers proble
 
 <br/>Running the program:
 ```bash
-Example1.exe
+Example2.exe
 ```
 will give the following output:
 

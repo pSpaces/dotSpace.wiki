@@ -1,7 +1,8 @@
 # Main 
 * [Home](home)
-* [Basics](Basics)
-* [Examples](Examples)
+* [Basics](basics)
+* [Basic Examples](basicexamples)
+* [Networked Examples](networkedexamples)
 
 # Contents
 * [Platform support](#using-dotspaces-with-windows-linux-and-mac)
