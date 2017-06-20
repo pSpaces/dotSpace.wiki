@@ -7,11 +7,14 @@ However, please note that the compiled versions might not run using mono.
 <br/>
 
 ## Example5 - Hello
-This example show how to setup a networked application using a [SpaceRepository](SpaceRepository-Class) and a [RemoteSpace](RemoteSpace-Class). The agent then obtains access to the space through a connection.
+This [Example](https://github.com/pSpaces/dotSpace/tree/master/Example5) show how to setup a networked application using a [SpaceRepository](SpaceRepository-Class) and a [RemoteSpace](RemoteSpace-Class). The agent then obtains access to the space through a connection.
+<br/> The initialization and startup is done in [Main.cs](https://github.com/pSpaces/dotSpace/blob/master/Example5/Program.cs), while the [Student.cs](https://github.com/pSpaces/dotSpace/blob/master/Example5/Student.cs) is the agent accessing the shared resource.
 
 #### Syntax
-* Using .NET type the following in the command line: *Example5.exe <name>*, where \<name> is a single parameter.
-* Using Mono type the following in the command line: *mono Example5.exe <name>*, where \<name> is a single parameter.
+* Using .NET type the following in the command line: *Example5.exe \<param>*.
+* Using Mono type the following in the command line: *mono Example5.exe \<param>*.
+
+<br/>where \<param> is a any name.
 
 <br/>Running the program with the following parameters:
 ```bash
@@ -27,15 +30,19 @@ Turing, you are attending course 02148
 <br/>
 
 ## Example6 - Dining Philosophers
-This example show how to implement a solution to the [Dining philosophers problem](https://en.wikipedia.org/wiki/Dining_philosophers_problem).
+This [Example](https://github.com/pSpaces/dotSpace/tree/master/Example6) show how to implement a solution to the [Dining philosophers problem](https://en.wikipedia.org/wiki/Dining_philosophers_problem).
+<br/> The initialization and startup is done in [Main.cs](https://github.com/pSpaces/dotSpace/blob/master/Example6/Program.cs), while the [Philosopher.cs](https://github.com/pSpaces/dotSpace/blob/master/Example6/Philosopher.cs) is the philosophers/agents struggling to eat the spaghetti only using their forks. In this example, the agents are struggling to obtain access to the shared resources over a persistent tcp connection. All agents share the same connection in this example.
 
 #### Syntax
-* Using .NET type the following in the command line: *Example6.exe*.
-* Using Mono type the following in the command line: *mono Example6.exe*.
+* Using .NET type the following in the command line: *Example6.exe \<param>*.
+* Using Mono type the following in the command line: *mono Example6.exe \<param>*.
 
-<br/>Running the program:
+<br/>where \<param> is either 'table' or 'philosopher'
+
+<br/>Running the programs in each console:
 ```bash
-Example6.exe
+Example6.exe table
+Example6.exe philosopher
 ```
 will give the following output:
 
@@ -76,7 +83,8 @@ Done eating: 4
 <br/>
 
 ## Example7 - Ping Pong
-This example shows how to pass a tuple back and forth between two agents. In this case the tuple holds the string value "ping" or "pong" and the number of times the tuple has been exchanged.
+This [Example](https://github.com/pSpaces/dotSpace/tree/master/Example7) shows how to pass a tuple back and forth between two agents. In this case the tuple holds the string value "ping" or "pong" and the number of times the tuple has been exchanged.
+<br/> The initialization and startup is done in [Main.cs](https://github.com/pSpaces/dotSpace/blob/master/Example7/Program.cs), while the [PingPong.cs](https://github.com/pSpaces/dotSpace/blob/master/Example7/PingPong.cs) is the agent passing the message back and forth. In this example the agents do not share the same tcp connection, but have an individual persistent tcp connection.
 
 #### Syntax
 * Using .NET type the following in the command line: *Example7.exe*.
@@ -109,12 +117,15 @@ will give the following output:
 ```
 
 ## Example8 - Producer Consumer
-This example show how to implement a solution to the [Producer-Consumer problem](https://en.wikipedia.org/wiki/Producer%E2%80%93consumer_problem).
-The program implements one producer agent, and three types of consumer agents: Food, Drug and Any.
+This [Example](https://github.com/pSpaces/dotSpace/tree/master/Example8) show how to implement a solution to the [Producer-Consumer problem](https://en.wikipedia.org/wiki/Producer%E2%80%93consumer_problem).
+<br/> The initialization and startup is done in [Main.cs](https://github.com/pSpaces/dotSpace/blob/master/Example8/Program.cs).forth.
+The program implements one producer agent in [Producer.cs](https://github.com/pSpaces/dotSpace/blob/master/Example8/Producer.cs), and three types of consumer agents in [Food.cs](https://github.com/pSpaces/dotSpace/blob/master/Example8/FoodConsumer.cs), [Drug.cs](https://github.com/pSpaces/dotSpace/blob/master/Example8/DrugConsumer.cs) and [Any.cs](https://github.com/pSpaces/dotSpace/blob/master/Example8/AnyConsumer.cs). All the agents in this example share the same [RemoteSpace](RemoteSpace-Class), but connections are created for each request. See [ConnectionMode](ConnectionMode-Enum).
 
 #### Syntax
-* Using .NET type the following in the command line: *Example8.exe*.
-* Using Mono type the following in the command line: *mono Example8.exe*.
+* Using .NET type the following in the command line: *Example8.exe <param>*.
+* Using Mono type the following in the command line: *mono Example8.exe <param>*.
+
+<br/>where \<param> is either 'producer' or 'consumer'
 
 <br/>Running the program:
 ```bash

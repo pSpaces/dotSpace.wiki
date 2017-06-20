@@ -11,8 +11,10 @@ This [Example](https://github.com/pSpaces/dotSpace/tree/master/Example1) show ho
 <br/> The initialization and startup is done in [Main.cs](https://github.com/pSpaces/dotSpace/blob/master/Example1/Program.cs), while the [Student.cs](https://github.com/pSpaces/dotSpace/blob/master/Example1/Student.cs) is the agent accessing the shared resource.
 
 #### Syntax
-* Using .NET type the following in the command line: *Example1.exe <name>*, where \<name> is a single parameter.
-* Using Mono type the following in the command line: *mono Example1.exe <name>*, where \<name> is a single parameter.
+* Using .NET type the following in the command line: *Example1.exe \<param>*.
+* Using Mono type the following in the command line: *mono Example1.exe \<param>*.
+
+<br/>where \<param> is a any name.
 
 <br/>Running the program with the following parameters:
 ```bash
