@@ -4,11 +4,11 @@
 * [Basics](basics)
 * [Basic Examples](basic-examples)
 
-# Basic Examples
-* [Example1 - Hello!](#example1---hello)
-* [Example2 - Dining philosophers](#example2---dining-philosophers)
-* [Example3 - Pingpong](#example3---ping-pong)
-* [Example4 - Producer Consumer](#example4---producer-consumer)
+# Contents
+* [Example5 - Hello!](#example5---hello)
+* [Example6 - Dining philosophers](#example6---dining-philosophers)
+* [Example7 - Pingpong](#example7---ping-pong)
+* [Example8 - Producer Consumer](#example8---producer-consumer)
 
 # Overview
 * [Tuple Class](Tuple-Class)

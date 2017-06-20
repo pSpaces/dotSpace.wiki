@@ -4,7 +4,7 @@
 * [Basics](basics)
 * [Networked Examples](networked-examples)
 
-# Basic Examples
+# Contents
 * [Example1 - Hello!](#example1---hello)
 * [Example2 - Dining philosophers](#example2---dining-philosophers)
 * [Example3 - Pingpong](#example3---ping-pong)
