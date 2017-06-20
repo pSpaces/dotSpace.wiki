@@ -5,6 +5,8 @@
 
 # Contents
 * [Space](#space)
+* [Tuple](#tuple)
+* [Pattern](#pattern)
 
 # Overview
 * [Tuple Class](Tuple-Class)
