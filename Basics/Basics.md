@@ -10,12 +10,12 @@ DotSpace support three concrete implementations tuple space datastructures:
 * [RandomSpace](RandomSpace-Class)
 
 Each of the above tuple space implementations function function in the same way, and offer the same operations. The only difference is the ordering of the tuple's within the datastructure.
+All concrete implementations of tuple spaces support *Put*, *Get*, *GetP*, *GetAll*, *Query*, *QueryP* and *QueryAll*.
 
 <br/>**Example of creating a new space:**
 ```cs
     FifoSpace space = new FifoSpace();
 ```
-All concrete implementations of tuple spaces support *Put*, *Get*, *GetP*, *GetAll*, *Query*, *QueryP* and *QueryAll*.
 
 <br/> 
 
@@ -29,6 +29,7 @@ The default [Tuple](Tuple-Class) class is a mutable container of values much lik
 ```
 The codesnippet above illustrates how to declare and instantiate a new tuple, and then store it inside a tuplespace. 
 <br/>*Please note that the '...' represents a variable number of arguments*
+
 <br/>
 
 ## Pattern
