@@ -11,3 +11,18 @@ While the default [Tuple](Tuple-Class) class is versatile, it does not necessari
 
 ## LifeForms
 ![alttext](Images/lifeforms.png)
+Lifeforms is a small evolution game, based on the concept of John Conway's [Game of Life](https://en.wikipedia.org/wiki/Conway%27s_Game_of_Life).
+The concept is however expanded as each lifeform carries four genes, *Life*, *Visual Range*, *Maximum number of children*, and *Speed* that allows its offspring to evolve when mating.
+The rules are simple:
+* Gather food until a sufficient amount is reached, then find a mate.
+* A lifeform is only a valid mate if its not directly related.
+* A lifeform can only see other lifeforms and food within the *Visual Range*.
+* For every action consume one food. If all food has been consumed, then reduce *Life* by 1.
+* When *Life* is 0, the lifeform dies.
+* If no mate or food is within the *Visual Range* then roam randomly.
+* In order to eat food, the lifeform must be within a distance of 1.
+* In order to mate with another lifeform B, the lifeform A must be within a distance of 1 with B.
+* When mating with another lifeform, the offspring will derrive its genes from the parents paired with a mutation. This mutation can be either positive or negative.
+
+![alttext](Images/lifeforms2.png)
+
