@@ -17,6 +17,8 @@ While the default [Tuple](Tuple-Class) class is versatile, it does not necessari
 
 #### Domain objects
 
+#### Remarks
+
 <br/>
 
 ## LifeForms
@@ -68,5 +70,8 @@ The program(s) uses a class library [Lifeforms](https://github.com/pSpaces/dotSp
 * [Food](https://github.com/pSpaces/dotSpace/blob/master/Lifeforms/Food.cs), [LifeformStats](https://github.com/pSpaces/dotSpace/blob/master/Lifeforms/LifeformStats.cs), [Position](https://github.com/pSpaces/dotSpace/blob/master/Lifeforms/Position.cs), and [SpawnLifeform](https://github.com/pSpaces/dotSpace/blob/master/Lifeforms/SpawnLifeform.cs) are custom tuples.
 * [EntityType](https://github.com/pSpaces/dotSpace/blob/master/Lifeforms/EntityType.cs) is a definition of tuple types.
 
-<br/>
+#### Remarks
+While the local version run both the visual presentation and the execution of the individual lifeforms, the networked version does not.
+In the networked version, the server is responsible for the visual presentation while the clients merely govern the underlying lifeforms AI.
 
+<br/>
