@@ -7,6 +7,7 @@ However, please note that the compiled versions might not run using mono.
 <br/>
 
 ## Custom Tuples
-This [Example](https://github.com/pSpaces/dotSpace/tree/master/Example1) show how to setup a simple application using an agent.
-<br/> The initialization and startup is done in [Main.cs](https://github.com/pSpaces/dotSpace/blob/master/Example1/Program.cs), while the [Student.cs](https://github.com/pSpaces/dotSpace/blob/master/Example1/Student.cs) is the agent accessing the shared resource.
+While the default [Tuple](Tuple-Class) class is versatile, it does not necessarily promote understanding of the domain its being used under. Developing more advanced programs than illustrated by the provided examples in sections [Basic Examples](basic-examples) and [Advanced Examples](advanced-examples), it often usefull to create domain objects that relate to the domain more clearly. In dotSpace, it is possible to create custom Tuple's that allows one to wrap the required properties of a tuple with domain properties. Please see section [ITupleFactory](ITupleFactory-Interface) for an example.
 
+## LifeForms
+![alttext](Images/lifeforms.png)
