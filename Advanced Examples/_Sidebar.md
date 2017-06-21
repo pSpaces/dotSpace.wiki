@@ -7,7 +7,7 @@
 
 # Contents
 * [Custom Tuples](#custom-tuples)
-* [Pong 2.0](#pong-2.0)
+* [Pong 2.0](#pong-20)
 * [Lifeforms](#lifeforms)
 
 # Overview
