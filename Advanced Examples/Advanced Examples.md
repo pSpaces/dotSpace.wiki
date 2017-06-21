@@ -9,6 +9,16 @@ However, please note that the compiled versions might not run using mono.
 ## Custom Tuples
 While the default [Tuple](Tuple-Class) class is versatile, it does not necessarily promote understanding of the domain its being used under. Developing more advanced programs than illustrated by the provided examples in sections [Basic Examples](basic-examples) and [Advanced Examples](advanced-examples), it often usefull to create domain objects that relate to the domain more clearly. In dotSpace, it is possible to create custom Tuple's that allows one to wrap the required properties of a tuple as domain properties. Please see section [ITupleFactory](ITupleFactory-Interface) for an example.
 
+<br/>
+
+## Pong 2.0
+
+#### Syntax
+
+#### Domain objects
+
+<br/>
+
 ## LifeForms
 ![alttext](Images/lifeforms.png)
 Lifeforms is a small evolution game, based on the concept of John Conway's [Game of Life](https://en.wikipedia.org/wiki/Conway%27s_Game_of_Life).
@@ -57,4 +67,6 @@ The program(s) uses a class library [Lifeforms](https://github.com/pSpaces/dotSp
 * [EntityFactory](https://github.com/pSpaces/dotSpace/blob/master/Lifeforms/EntityFactory.cs), creates custom tuples based on the entity type. See the example in [ITupleFactory](ITupleFactory-Interface).
 * [Food](https://github.com/pSpaces/dotSpace/blob/master/Lifeforms/Food.cs), [LifeformStats](https://github.com/pSpaces/dotSpace/blob/master/Lifeforms/LifeformStats.cs), [Position](https://github.com/pSpaces/dotSpace/blob/master/Lifeforms/Position.cs), and [SpawnLifeform](https://github.com/pSpaces/dotSpace/blob/master/Lifeforms/SpawnLifeform.cs) are custom tuples.
 * [EntityType](https://github.com/pSpaces/dotSpace/blob/master/Lifeforms/EntityType.cs) is a definition of tuple types.
+
+<br/>
 
