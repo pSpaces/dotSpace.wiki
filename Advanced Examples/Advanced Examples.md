@@ -39,9 +39,16 @@ The networked version consists of a client found [here](https://github.com/pSpac
 
 *Please note, that mono might have problems running this program.*
 
+<br/>Running the program:
+```bash
+LocalLifeforms.exe
+```
+will show a similar view of the following:
+
 ![alttext](Images/lifeforms2.png)
 *The purple ¤ represent a lifeform, while the green @ represent food.*
 
+#### Domain objects 
 The program(s) uses a class library [Lifeforms](https://github.com/pSpaces/dotSpace/tree/master/Lifeforms) containing multiple classes:
 * [View](https://github.com/pSpaces/dotSpace/blob/master/Lifeforms/View.cs), is a console based presenter.
 * [LifeformDispatcher](https://github.com/pSpaces/dotSpace/blob/master/Lifeforms/LifeformDispatcher.cs), creates new offspring when lifeforms mate.
