@@ -29,5 +29,25 @@ The rules are simple:
 *The purple ¤ represent a lifeform, while the green @ represent food.*
 
 The game itself can be run as a local or distributed application.
-To run the game locally
+
+#### Syntax
+The local version is found [here](https://github.com/pSpaces/dotSpace/tree/master/LocalLifeforms).
+* Using .NET type the following in the command line: *LocalLifeforms.exe*.
+* Using Mono type the following in the command line: *mono LocalLifeforms.exe*.
+
+The networked version consists of a client found [here](https://github.com/pSpaces/dotSpace/tree/master/LifeformsClient), and a server found [here](https://github.com/pSpaces/dotSpace/tree/master/LifeformsServer).
+* Using .NET type the following in the command line: *LifeformsClient.exe* or *LifeformsServer.exe*.
+* Using Mono type the following in the command line: *mono LifeformsClient.exe* or *mono LifeformsServer.exe*.
+
+*Please note, that mono might have problems running this program.*
+
+The program(s) uses a class library [Lifeforms](https://github.com/pSpaces/dotSpace/tree/master/Lifeforms) containing multiple classes:
+* [Game](https://github.com/pSpaces/dotSpace/blob/master/Lifeforms/Game.cs), is the main class for the program.
+* [View](https://github.com/pSpaces/dotSpace/blob/master/Lifeforms/View.cs), is a console based presenter.
+* [LifeformDispatcher](https://github.com/pSpaces/dotSpace/blob/master/Lifeforms/LifeformDispatcher.cs), creates new lifeforms when they mate.
+* [FoodDispenser](https://github.com/pSpaces/dotSpace/blob/master/Lifeforms/FoodDispenser.cs), creates new food when a given food item has been fully eaten.
+* [Lifeform](https://github.com/pSpaces/dotSpace/blob/master/Lifeforms/Lifeform.cs), governs AI of a given lifeform.
+* [EntityFactory](https://github.com/pSpaces/dotSpace/blob/master/Lifeforms/EntityFactory.cs), creates custom tuples based on the entity type. See the example in [ITupleFactory](ITupleFactory-Interface).
+* [Food](https://github.com/pSpaces/dotSpace/blob/master/Lifeforms/Food.cs), [LifeformStats](https://github.com/pSpaces/dotSpace/blob/master/Lifeforms/LifeformStats.cs), [Position](https://github.com/pSpaces/dotSpace/blob/master/Lifeforms/Position.cs), and [SpawnLifeform](https://github.com/pSpaces/dotSpace/blob/master/Lifeforms/SpawnLifeform.cs) are custom tuples.
+* [EntityType](https://github.com/pSpaces/dotSpace/blob/master/Lifeforms/EntityType.cs) is a definition of tuple types.
 
