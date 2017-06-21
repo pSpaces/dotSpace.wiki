@@ -7,7 +7,7 @@ However, please note that the compiled versions might not run using mono.
 <br/>
 
 ## Custom Tuples
-While the default [Tuple](Tuple-Class) class is versatile, it does not necessarily promote understanding of the domain its being used under. Developing more advanced programs than illustrated by the provided examples in sections [Basic Examples](basic-examples) and [Advanced Examples](advanced-examples), it often usefull to create domain objects that relate to the domain more clearly. In dotSpace, it is possible to create custom Tuple's that allows one to wrap the required properties of a tuple with domain properties. Please see section [ITupleFactory](ITupleFactory-Interface) for an example.
+While the default [Tuple](Tuple-Class) class is versatile, it does not necessarily promote understanding of the domain its being used under. Developing more advanced programs than illustrated by the provided examples in sections [Basic Examples](basic-examples) and [Advanced Examples](advanced-examples), it often usefull to create domain objects that relate to the domain more clearly. In dotSpace, it is possible to create custom Tuple's that allows one to wrap the required properties of a tuple as domain properties. Please see section [ITupleFactory](ITupleFactory-Interface) for an example.
 
 ## LifeForms
 ![alttext](Images/lifeforms.png)
@@ -23,6 +23,11 @@ The rules are simple:
 * In order to eat food, the lifeform must be within a distance of 1.
 * In order to mate with another lifeform B, the lifeform A must be within a distance of 1 with B.
 * When mating with another lifeform, the offspring will derrive its genes from the parents paired with a mutation. This mutation can be either positive or negative.
+* A lifeform may only reproduce the number of times specified by *Maximum number of children*.
 
 ![alttext](Images/lifeforms2.png)
+*The purple ¤ represent a lifeform, while the green @ represent food.*
+
+The game itself can be run as a local or distributed application.
+To run the game locally
 
