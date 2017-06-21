@@ -122,8 +122,8 @@ This [Example](https://github.com/pSpaces/dotSpace/tree/master/Example8) show ho
 The program implements one producer agent in [Producer.cs](https://github.com/pSpaces/dotSpace/blob/master/Example8/Producer.cs), and three types of consumer agents in [Food.cs](https://github.com/pSpaces/dotSpace/blob/master/Example8/FoodConsumer.cs), [Drug.cs](https://github.com/pSpaces/dotSpace/blob/master/Example8/DrugConsumer.cs) and [Any.cs](https://github.com/pSpaces/dotSpace/blob/master/Example8/AnyConsumer.cs). All the agents in this example share the same [RemoteSpace](RemoteSpace-Class), but connections are created for each request. See [ConnectionMode](ConnectionMode-Enum) for a description of the different connections modes.
 
 #### Syntax
-* Using .NET type the following in the command line: *Example8.exe <param>*.
-* Using Mono type the following in the command line: *mono Example8.exe <param>*.
+* Using .NET type the following in the command line: *Example8.exe \<param>*.
+* Using Mono type the following in the command line: *mono Example8.exe \<param>*.
 
 <br/>where \<param> is either 'producer' or 'consumer'
 

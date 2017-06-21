@@ -3,6 +3,7 @@
 * [Getting Started](getting-started)
 * [Basic Examples](basic-examples)
 * [Networked Examples](networked-examples)
+* [Advanced Examples](advanced-examples)
 
 # Contents
 * [Space](#space)

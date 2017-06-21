@@ -3,6 +3,7 @@
 * [Basics](basics)
 * [Basic Examples](basic-examples)
 * [Networked Examples](networked-examples)
+* [Advanced Examples](advanced-examples)
 
 # Overview
 * [Tuple Class](Tuple-Class)

@@ -3,6 +3,7 @@
 * [Getting Started](getting-started)
 * [Basics](basics)
 * [Basic Examples](basic-examples)
+* [Advanced Examples](advanced-examples)
 
 # Contents
 * [Example5 - Hello!](#example5---hello)
