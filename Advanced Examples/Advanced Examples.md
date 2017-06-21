@@ -25,8 +25,6 @@ The rules are simple:
 * When mating with another lifeform, the offspring will derrive its genes from the parents paired with a mutation. This mutation can be either positive or negative.
 * A lifeform may only reproduce the number of times specified by *Maximum number of children*.
 
-![alttext](Images/lifeforms2.png)
-*The purple ¤ represent a lifeform, while the green @ represent food.*
 
 The game itself can be run as a local or distributed application.
 
@@ -41,11 +39,13 @@ The networked version consists of a client found [here](https://github.com/pSpac
 
 *Please note, that mono might have problems running this program.*
 
+![alttext](Images/lifeforms2.png)
+*The purple ¤ represent a lifeform, while the green @ represent food.*
+
 The program(s) uses a class library [Lifeforms](https://github.com/pSpaces/dotSpace/tree/master/Lifeforms) containing multiple classes:
-* [Game](https://github.com/pSpaces/dotSpace/blob/master/Lifeforms/Game.cs), is the main class for the program.
 * [View](https://github.com/pSpaces/dotSpace/blob/master/Lifeforms/View.cs), is a console based presenter.
-* [LifeformDispatcher](https://github.com/pSpaces/dotSpace/blob/master/Lifeforms/LifeformDispatcher.cs), creates new lifeforms when they mate.
-* [FoodDispenser](https://github.com/pSpaces/dotSpace/blob/master/Lifeforms/FoodDispenser.cs), creates new food when a given food item has been fully eaten.
+* [LifeformDispatcher](https://github.com/pSpaces/dotSpace/blob/master/Lifeforms/LifeformDispatcher.cs), creates new offspring when lifeforms mate.
+* [FoodDispenser](https://github.com/pSpaces/dotSpace/blob/master/Lifeforms/FoodDispenser.cs), creates new food when a given food item has been fully eaten, or spoil.
 * [Lifeform](https://github.com/pSpaces/dotSpace/blob/master/Lifeforms/Lifeform.cs), governs AI of a given lifeform.
 * [EntityFactory](https://github.com/pSpaces/dotSpace/blob/master/Lifeforms/EntityFactory.cs), creates custom tuples based on the entity type. See the example in [ITupleFactory](ITupleFactory-Interface).
 * [Food](https://github.com/pSpaces/dotSpace/blob/master/Lifeforms/Food.cs), [LifeformStats](https://github.com/pSpaces/dotSpace/blob/master/Lifeforms/LifeformStats.cs), [Position](https://github.com/pSpaces/dotSpace/blob/master/Lifeforms/Position.cs), and [SpawnLifeform](https://github.com/pSpaces/dotSpace/blob/master/Lifeforms/SpawnLifeform.cs) are custom tuples.
