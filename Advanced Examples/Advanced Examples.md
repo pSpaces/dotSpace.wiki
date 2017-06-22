@@ -15,6 +15,24 @@ While the default [Tuple](Tuple-Class) class is versatile, it does not necessari
 ![alttext](Images/pong.png)
 
 #### Syntax
+The local version is found [here](https://github.com/pSpaces/dotSpace/tree/master/LocalPong).
+* Using .NET type the following in the command line: *LocalPong.exe*.
+* Using Mono type the following in the command line: *mono LocalPongs.exe*.
+
+The networked version consists of a client found [here](https://github.com/pSpaces/dotSpace/tree/master/PongPlayer), and a server found [here](https://github.com/pSpaces/dotSpace/tree/master/PongServer).
+* Using .NET type the following in the command line: *PongPlayer.exe* or *PongServer.exe*.
+* Using Mono type the following in the command line: *mono PongPlayer.exe* or *mono PongServer.exe*.¨
+
+*Please note, that mono might have problems running this program.*
+
+<br/>Running the program:
+```bash
+LocalPong.exe
+```
+will show a similar view of the following:
+
+![alttext](Images/pong2.png)
+*The purple ¤ represent a lifeform, while the green @ represent food.*
 
 #### Domain objects
 
