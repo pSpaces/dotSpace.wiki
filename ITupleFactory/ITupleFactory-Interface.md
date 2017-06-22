@@ -129,6 +129,5 @@ By using a tuple factory, one can create more advanced tuple entities allowing a
 
 ```
 <br/>
-<br/>
 
 
