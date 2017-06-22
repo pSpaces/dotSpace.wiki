@@ -117,7 +117,7 @@ will give the following output:
 ```
 
 ## Example8 - Producer Consumer
-This [Example](https://github.com/pSpaces/dotSpace/tree/master/Example8) show how to implement a solution to the [Producer-Consumer problem](https://en.wikipedia.org/wiki/Producer%E2%80%93consumer_problem).
+This [Example](https://github.com/pSpaces/dotSpace/tree/master/Example8) show how to implement a producer and consumer agent.
 <br/> The initialization and startup is done in [Main.cs](https://github.com/pSpaces/dotSpace/blob/master/Example8/Program.cs).forth.
 The program implements one producer agent in [Producer.cs](https://github.com/pSpaces/dotSpace/blob/master/Example8/Producer.cs), and three types of consumer agents in [Food.cs](https://github.com/pSpaces/dotSpace/blob/master/Example8/FoodConsumer.cs), [Drug.cs](https://github.com/pSpaces/dotSpace/blob/master/Example8/DrugConsumer.cs) and [Any.cs](https://github.com/pSpaces/dotSpace/blob/master/Example8/AnyConsumer.cs). All the agents in this example share the same [RemoteSpace](RemoteSpace-Class), but connections are created for each request. See [ConnectionMode](ConnectionMode-Enum) for a description of the different connections modes.
 

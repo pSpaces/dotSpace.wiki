@@ -13,6 +13,14 @@ While the default [Tuple](Tuple-Class) class is versatile, it does not necessari
 
 ## Pong 2.0
 ![alttext](Images/pong.png)
+Pong 2.0 is a deriviation of the original [PONG](https://en.wikipedia.org/wiki/Pong). The game only implements a simple AI that plays against itself, leaving you to implement a playercontroller.
+The rules are simple:
+* One point is awarded for getting the pong behind the opponent's pad.
+* The pong will change direction when hitting a surface.
+* When changing direction, the outbound angle is the inverse of the inbound angle.
+* Upon changing direction of the pong, a small random variation will be added.
+
+The game can be run as either a local game or as a networked play with two opponents.
 
 #### Syntax
 The local version is found [here](https://github.com/pSpaces/dotSpace/tree/master/LocalPong).
@@ -20,8 +28,10 @@ The local version is found [here](https://github.com/pSpaces/dotSpace/tree/maste
 * Using Mono type the following in the command line: *mono LocalPongs.exe*.
 
 The networked version consists of a client found [here](https://github.com/pSpaces/dotSpace/tree/master/PongPlayer), and a server found [here](https://github.com/pSpaces/dotSpace/tree/master/PongServer).
-* Using .NET type the following in the command line: *PongPlayer.exe* or *PongServer.exe*.
-* Using Mono type the following in the command line: *mono PongPlayer.exe* or *mono PongServer.exe*.¨
+* Using .NET type the following in the command line: *PongPlayer.exe \<param>* or *PongServer.exe*.
+* Using Mono type the following in the command line: *mono PongPlayer.exe \<param>* or *mono PongServer.exe*.¨
+
+<br/>where \<param> is either '1' or '2'.
 
 *Please note, that mono might have problems running this program.*
 
@@ -32,11 +42,20 @@ LocalPong.exe
 will show a similar view of the following:
 
 ![alttext](Images/pong2.png)
-*The purple ¤ represent a lifeform, while the green @ represent food.*
+*The red o represent the pong, while the green | represent the player pad.*
 
 #### Domain objects
+The program(s) uses a class library [Pong](https://github.com/pSpaces/dotSpace/tree/master/Pong) containing multiple classes:
+* [AIPlayer](https://github.com/pSpaces/dotSpace/blob/master/Pong/AIPlayer.cs), is the AI player controlling the pad.
+* [EntityFactory](https://github.com/pSpaces/dotSpace/blob/master/Pong/EntityFactory.cs), creates custom tuples based on the entity type. See the example in [ITupleFactory](ITupleFactory-Interface).
+* [EntityType](https://github.com/pSpaces/dotSpace/blob/master/Pong/EntityType.cs) is a definition of tuple types.
+* [PongController](https://github.com/pSpaces/dotSpace/blob/master/Pong/PongController.cs), is the agent controlling the pong movement, and trajectory calculations.
+* [PlayerInfo](https://github.com/pSpaces/dotSpace/blob/master/Pong/PlayerInfo.cs), [Position](https://github.com/pSpaces/dotSpace/blob/master/Pong/Position.cs), [Pong](https://github.com/pSpaces/dotSpace/blob/master/Pong/Pong.cs), are custom tuples.
+* [View](https://github.com/pSpaces/dotSpace/blob/master/Pong/View.cs), is a console based presenter.
 
 #### Remarks
+While the local version run both the visual presentation, the execution of the individual players and the pong, the networked version does not.
+In the networked version, the server is only responsible for the pong controller, while the clients both display the visual presentation and govern the AI player.
 
 <br/>
 
