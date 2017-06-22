@@ -1,4 +1,4 @@
-
+﻿
 # Tuple Spaces and All That #
 
 ### What is a tuple space?
@@ -30,4 +30,7 @@ of elements does not matter.
 
 ### How to get started
 Please follow the guide [Getting started](getting-started), seen in the overview to the right, to setup the environment.
+
+
+*The documentation was written by Shane D. McLean.*
 
