@@ -32,5 +32,5 @@ of elements does not matter.
 Please follow the guide [Getting started](getting-started), seen in the overview to the right, to setup the environment.
 
 
-*The documentation was written by Shane D. McLean.*
+<br/>*The documentation was written by Shane D. McLean.*
 
