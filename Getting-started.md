@@ -62,7 +62,7 @@ We also need to specify the namespaces that we access. This is done at the top o
 
 ```cs
 using dotSpace.Interfaces;
-using dotSpace.Objects.Spaces;
+using dotSpace.Objects.Space;
 using System;
 
 
