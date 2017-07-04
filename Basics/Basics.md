@@ -22,7 +22,7 @@ All concrete implementations of tuple spaces support *Put*, *Get*, *GetP*, *GetA
 ## Tuple
 The default [Tuple](Tuple-Class) class is a mutable container of values much like arrays. While the values within the tuple can be modified, the size is fixed once instantiated.
 
-<br/>**Example of using a declared pattern variable:**
+<br/>**Example of using a declared tuple variable:**
 ```cs
     Tuple t1 = new Tuple("myvalue1",..., 1234);
     space.Put(t1);
