@@ -4,7 +4,7 @@ This section will give a brief walkthrough on the basics of dotSpace.
 <br/>
 
 ## Space
-DotSpace support three concrete implementations tuple space datastructures:
+DotSpace supports three concrete implementations tuple space datastructures:
 * [FifoSpace](FifoSpace-Class)
 * [LifoSpace](LifoSpace-Class)
 * [RandomSpace](RandomSpace-Class)
