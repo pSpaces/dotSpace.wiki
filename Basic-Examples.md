@@ -1,4 +1,4 @@
-This section will contain the basic examples, covering usage of the tuple space as a local datastructure and agents as lightweight processes that access the shared resource.
+This section will contain some basic examples, covering usage of the tuple space as a local data structure and agents as lightweight processes that access the tuple space as a shared resource.
 
 ## Getting started
 To try the examples you can either download the complete source and recompile them, or download the compiled versions from the following link: <a href="https://github.com/pSpaces/dotSpace/releases">Latest-release</a>.
@@ -7,7 +7,7 @@ However, please note that the compiled versions might not run using mono.
 <br/>
 
 ## Example1 - Hello
-This [Example](https://github.com/pSpaces/dotSpace/tree/master/Example1) show how to setup a simple application using an agent.
+This [Example](https://github.com/pSpaces/dotSpace/tree/master/Example1) shows how to setup a simple application using an agent.
 <br/> The initialization and startup is done in [Main.cs](https://github.com/pSpaces/dotSpace/blob/master/Example1/Program.cs), while the [Student.cs](https://github.com/pSpaces/dotSpace/blob/master/Example1/Student.cs) is the agent accessing the shared resource.
 
 #### Syntax
@@ -30,7 +30,7 @@ Turing, you are attending course 02148
 <br/>
 
 ## Example2 - Dining Philosophers
-This [Example](https://github.com/pSpaces/dotSpace/tree/master/Example2) show how to implement a solution to the [Dining philosophers problem](https://en.wikipedia.org/wiki/Dining_philosophers_problem).
+This [Example](https://github.com/pSpaces/dotSpace/tree/master/Example2) shows how to implement a solution to the [Dining philosophers problem](https://en.wikipedia.org/wiki/Dining_philosophers_problem).
 <br/> The initialization and startup is done in [Main.cs](https://github.com/pSpaces/dotSpace/blob/master/Example2/Program.cs), while the [Philosopher.cs](https://github.com/pSpaces/dotSpace/blob/master/Example2/Philosopher.cs) is the philosophers/agents struggling to eat the spaghetti only using their forks.
 
 #### Syntax
