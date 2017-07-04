@@ -1,4 +1,4 @@
-This section will contain the basic examples, covering usage of the tuple space as a networked datastructure and agents as lightweight processes that access the shared resource.
+This section contains some basic examples, covering usage of the tuple space as a networked data structure and agents as lightweight processes that access the shared resource.
 
 ## Getting started
 To try the examples you can either download the complete source and recompile them, or download the compiled versions from the following link: <a href="https://github.com/pSpaces/dotSpace/releases">Latest-release</a>.
