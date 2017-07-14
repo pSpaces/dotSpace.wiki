@@ -1,12 +1,12 @@
-Entity containing the minimal properties of any response type message.<br/>
+Concrete entity containing the minimal properties of any response type message.<br/>
 
 ## Inheritance Hierarchy
-Object > [MessageBase](MessageBase-Class)
+Object > [MessageBase](MessageBase-Class) > [ResponseBase](ResponseBase-Class)
 <br/>
 
 ## Syntax
 ```cs
-public class BasicResponse : MessageBase, IMessage
+public class BasicResponse : ResponseBase, IMessage
 ```
 <br/>
 
@@ -31,8 +31,16 @@ public class BasicResponse : MessageBase, IMessage
 
 <br/>
 
+## Methods
+|Name&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|Description|
+|:---|:---|
+|Box()|Boxes the message contents from native .NET primitive types into language independent textual representations.|
+|Unbox()|Unboxes the message contents from language independent textual representations into native .NET primitive types.|
+
+<br/>
+
 ## See Also
-[MessageBase](MessageBase-Class), [IMessage](IMessage-Interface), [ActionType](ActionType-Enum), [StatusCode](StatusCode-Enum)
+[MessageBase](MessageBase-Class), [ResponseBase](ResponseBase-Class), [IMessage](IMessage-Interface), [ActionType](ActionType-Enum), [StatusCode](StatusCode-Enum)
 <br/>
 
 

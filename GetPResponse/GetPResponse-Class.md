@@ -1,12 +1,12 @@
 Entity representing a message of a GetP response.<br/>
 
 ## Inheritance Hierarchy
-Object > [MessageBase](MessageBase-Class) > [BasicResponse](BasicResponse-Class)
+Object > [MessageBase](MessageBase-Class) > [ResponseBase](ResponseBase-Class)
 <br/>
 
 ## Syntax
 ```cs
-public sealed class GetPResponse : BasicResponse, IMessage, IResult
+public sealed class GetPResponse : ResponseBase, IMessage
 ```
 <br/>
 
@@ -32,8 +32,16 @@ public sealed class GetPResponse : BasicResponse, IMessage, IResult
 
 <br/>
 
+## Methods
+|Name&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|Description|
+|:---|:---|
+|Box()|Boxes the message contents from native .NET primitive types into language independent textual representations.|
+|Unbox()|Unboxes the message contents from language independent textual representations into native .NET primitive types.|
+
+<br/>
+
 ## See Also
-[MessageBase](MessageBase-Class), [BasicResponse](BasicResponse-Class), [IMessage](IMessage-Interface), [IResult](IResult-Interface), [StatusCode](StatusCode-Enum)
+[MessageBase](MessageBase-Class), [ResponseBase](ResponseBase-Class), [IMessage](IMessage-Interface), [StatusCode](StatusCode-Enum)
 <br/>
 
 

@@ -60,7 +60,7 @@ To test that you have completed the above steps correctly, replace the existing 
 We also need to specify the namespaces that we access. This is done at the top of the source file.
 
 ```cs
-using dotSpace.Interfaces;
+using dotSpace.Interfaces.Space;
 using dotSpace.Objects.Space;
 using System;
 

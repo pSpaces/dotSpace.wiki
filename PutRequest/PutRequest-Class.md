@@ -1,12 +1,12 @@
 Entity representing a message of a Put request.<br/>
 
 ## Inheritance Hierarchy
-Object > [MessageBase](MessageBase-Class) > [BasicRequest](BasicRequest-Class)
+Object > [MessageBase](MessageBase-Class) > [RequestBase](RequestBase-Class)
 <br/>
 
 ## Syntax
 ```cs
-public sealed class PutRequest : BasicRequest, IMessage, IWriteRequest
+public sealed class PutRequest : RequestBase, IMessage
 ```
 <br/>
 
@@ -30,8 +30,16 @@ public sealed class PutRequest : BasicRequest, IMessage, IWriteRequest
 
 <br/>
 
+## Methods
+|Name&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|Description|
+|:---|:---|
+|Box()|Boxes the message contents from native .NET primitive types into language independent textual representations.|
+|Unbox()|Unboxes the message contents from language independent textual representations into native .NET primitive types.|
+
+<br/>
+
 ## See Also
-[MessageBase](MessageBase-Class), [BasicRequest](BasicRequest-Class), [IMessage](IMessage-Interface), [IWriteRequest](IWriteRequest-Interface)
+[MessageBase](MessageBase-Class), [RequestBase](RequestBase-Class), [IMessage](IMessage-Interface)
 <br/>
 
 

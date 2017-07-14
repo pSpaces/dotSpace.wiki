@@ -29,6 +29,14 @@ public abstract class MessageBase : IMessage
 
 <br/>
 
+## Methods
+|Name&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|Description|
+|:---|:---|
+|Box()|Boxes the message contents from native .NET primitive types into language independent textual representations.|
+|Unbox()|Unboxes the message contents from language independent textual representations into native .NET primitive types.|
+
+<br/>
+
 ## See Also
 [IMessage](IMessage-Interface), [ActionType](ActionType-Enum)
 <br/>
