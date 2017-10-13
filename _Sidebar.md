@@ -8,8 +8,8 @@
 # Overview
 * [Tuple Class](Tuple-Class)
 * [Pattern Class](Pattern-Class)
-* [FifoSpace Class](FifoSpace-Class)
-* [LifoSpace Class](LifoSpace-Class)
+* [SequentialSpace Class](SequentialSpace-Class)
+* [PileSpace Class](PileSpace-Class)
 * [RandomSpace Class](RandomSpace-Class)
 * [AgentBase Class](AgentBase-Class)
 * [RemoteSpace Class](RemoteSpace-Class)

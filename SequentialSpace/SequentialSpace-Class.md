@@ -6,14 +6,14 @@ Object > [SpaceBase](SpaceBase-Class)
 
 ## Syntax
 ```cs
-public sealed class FifoSpace : SpaceBase, ISpace
+public sealed class SequentialSpace : SpaceBase, ISpace
 ```
 <br/>
 
 ## Constructors
-|Name&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|Description|
+|Name&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|Description|
 |:---|:---|
-|FifoSpace([ITupleFactory](ITupleFactory-Interface))|Initializes a new instance of the FifoSpace class. All tuples will be created using the provided tuple factory;            if none is provided the default TupleFactory will be used.|
+|SequentialSpace([ITupleFactory](ITupleFactory-Interface))|Initializes a new instance of the SequentialSpace class. All tuples will be created using the provided tuple factory;            if none is provided the default TupleFactory will be used.|
 
 <br/>
 
@@ -39,17 +39,17 @@ public sealed class FifoSpace : SpaceBase, ISpace
 <br/>
 
 ## Remarks
-The FifoSpace class is a threadsafe data structure. It implements the [ISpace](ISpace-Interface) interface. 
+The SequentialSpace class is a threadsafe data structure. It implements the [ISpace](ISpace-Interface) interface. 
 <br/>You can add tuples to a Space by using the **Put** methods. Conversely, tuples can be fetched through **Query**, **QueryP**, **QueryAll**, **Get**, **GetP** and **GetAll**.  
 <br/>Please note that:
 * All variants of the **Get** operations not only fetches the tuple(s), but also removes them from the space.
 * All variants of the **Query** operations returns a clone of the tuple stored in the Space, and not a referenced tuple.
 
 **Performance Considerations**<br/>
-The FifoSpace class utilizes an internal hashmap for partitioning. Upon insertion of a [Tuple](Tuple-Class), the hashvalue of the tuple is computed by the tuple signature. The tuple is then placed in a partition matching the hashvalue. This means that for each unique tuple signature, a partition is created. Subsequently, the searching time is reduced to the partition size. 
+The SequentialSpace class utilizes an internal hashmap for partitioning. Upon insertion of a [Tuple](Tuple-Class), the hashvalue of the tuple is computed by the tuple signature. The tuple is then placed in a partition matching the hashvalue. This means that for each unique tuple signature, a partition is created. Subsequently, the searching time is reduced to the partition size. 
 When fetching tuples, the underlying parition in the tuple space is searched linearly. The worstcase runtime is thus O(n) where *n* is number of elements in the partition.
 <br/><br/>
-The FifoSpace class utilizes a Readers-Writer-locking mechanism. This means that the multiple concurrent **Query** operations is possible. Furthermore, because the underlying set is partitioned, multiple **Get** and **Put** are possible, as long they are performed on seperate partitions.
+The SequentialSpace class utilizes a Readers-Writer-locking mechanism. This means that the multiple concurrent **Query** operations is possible. Furthermore, because the underlying set is partitioned, multiple **Get** and **Put** are possible, as long they are performed on seperate partitions.
 <br/><br/>
 Tuples are retrieved by FIFO ordering with respect to the underlying partitions.
 <br/>
@@ -59,7 +59,7 @@ The following example shows how the ordering effect transactions when using a FI
 ```cs
     static void Main(string[] args)
     {
-        ISpace fifoOrdered = new FifoSpace();
+        ISpace fifoOrdered = new SequentialSpace();
         Console.WriteLine("Putting and getting tuple's using FIFO ordering:");
 
         for(int cnt=0; cnt<10; cnt++)
