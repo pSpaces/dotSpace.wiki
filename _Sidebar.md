@@ -10,7 +10,6 @@
 * [Pattern Class](Pattern-Class)
 * [SequentialSpace Class](SequentialSpace-Class)
 * [PileSpace Class](PileSpace-Class)
-* [RandomSpace Class](RandomSpace-Class)
 * [AgentBase Class](AgentBase-Class)
 * [RemoteSpace Class](RemoteSpace-Class)
 * [SpaceRepository Class](SpaceRepository-Class)
