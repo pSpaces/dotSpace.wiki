@@ -1,5 +1,5 @@
 This tutorial will guide you to setup your environment so you can use dotSpaces for your very own project.
-You can chose to either work directly with the binaries, or download the complete source and compile it yourself.
+You can chose to either work directly with the binaries using the nuget packet manager, or download the complete source and compile it yourself.
 Both can be obtained from the following link: <a href="https://github.com/pSpaces/dotSpace/releases">Latest-release</a>. You can also obtain the sources by cloning the github repository [dotSpaces](https://github.com/pSpaces/dotSpace). If you want to work with the examples, you must download their source code.
 
 ## Using dotSpaces with Windows, Linux and Mac
@@ -34,11 +34,12 @@ The following section will illustrate how to get started with dotSpaces using Vi
 **You have now created a simple console application, in order to proceed with dotSpaces we need to add a reference to the binaries.**
 
 7) To the right in the *Solution Explorer* pane, expand the project. 
-8) Then right click on the *References* and select *Add Reference*.
+8) Then right click on the *Manage Nuget Packages* and select *Add Reference*.
+![alttext](Images/addpackage2.png)
+9) Select 'Browse' and write 'sotSpace' in the listbox below.
+10) Select the 'dotSpace by Shane McLean' and press 'Install'
+![alttext](Images/addpackage2.png)
 
-![alttext](Images/addreference.png)
-
-9) Browse to where you have unzipped the binaries and select the *dotSpace.dll*.
 
 ## Testing the setup
 To test that you have completed the above steps correctly, replace the existing class *Program* with the one below:
