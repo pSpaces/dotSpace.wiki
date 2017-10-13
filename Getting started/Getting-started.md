@@ -53,8 +53,8 @@ To test that you have completed the above steps correctly, replace the existing 
         static void Main(string[] args)
         {
             SequentialSpace inbox = new SequentialSpace();
-            dtu.Put("Hello world!");
-            ITuple tuple = dtu.Get(typeof(string));
+            inbox.Put("Hello world!");
+            ITuple tuple = inbox.Get(typeof(string));
             Console.WriteLine(tuple);
             Console.Read();
         }
