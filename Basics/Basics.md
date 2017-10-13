@@ -5,16 +5,15 @@ This section will give a brief walkthrough on the basics of dotSpace.
 
 ## Space
 DotSpace supports three concrete implementations tuple space data structures:
-* [FifoSpace](FifoSpace-Class)
-* [LifoSpace](LifoSpace-Class)
-* [RandomSpace](RandomSpace-Class)
+* [SequentialSpace](SequentialSpace-Class)
+* [PileSpace](PileSpace-Class)
 
 Each of the above tuple space implementations offer the same operations and have similar behaviour. The only difference is the ordering of the tuple's within the data structure.
 All concrete implementations of tuple spaces support *Put*, *Get*, *GetP*, *GetAll*, *Query*, *QueryP* and *QueryAll*.
 
 <br/>**Example of creating a new space:**
 ```cs
-    FifoSpace space = new FifoSpace();
+    SequentialSpace space = new SequentialSpace();
 ```
 
 <br/> 
