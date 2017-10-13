@@ -48,7 +48,7 @@ To test that you have completed the above steps correctly, replace the existing 
     {
         static void Main(string[] args)
         {
-            FifoSpace dtu = new FifoSpace();
+            SequentialSpace dtu = new SequentialSpace();
             dtu.Put("Hello world!");
             ITuple tuple = dtu.Get(typeof(string));
             Console.WriteLine(tuple);
