@@ -35,9 +35,12 @@ The following section will illustrate how to get started with dotSpaces using Vi
 
 7) To the right in the *Solution Explorer* pane, expand the project. 
 8) Then right click on the *Manage Nuget Packages* and select *Add Reference*.
+
 ![alttext](Images/addpackage2.png)
+
 9) Select 'Browse' and write 'sotSpace' in the listbox below.
 10) Select the 'dotSpace by Shane McLean' and press 'Install'
+
 ![alttext](Images/addpackage2.png)
 
 
